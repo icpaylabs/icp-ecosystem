@@ -73,6 +73,11 @@ body:
     validations:
       required: true
   - type: textarea
+    id: showcase_images
+    attributes:
+      label: Showcase Image CDN URLs (optional, max 9, one per line)
+      placeholder: https://cdn.example.com/screen-1.png
+  - type: textarea
     id: canisters
     attributes:
       label: Canister IDs (at least 1 required, one per line: canister-id | name | role)

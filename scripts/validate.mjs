@@ -82,6 +82,15 @@ for (const file of files) {
   if (!isHttpsUrl(data.logo)) {
     errors.push(`${file}: logo is required and must be a valid https:// URL`)
   }
+  if (data.showcaseImages !== undefined) {
+    if (
+      !Array.isArray(data.showcaseImages) ||
+      data.showcaseImages.length > 9 ||
+      data.showcaseImages.some((u) => !isHttpsUrl(u))
+    ) {
+      errors.push(`${file}: showcaseImages must be <= 9 valid https:// URLs`)
+    }
+  }
   if (!VALID_STATUSES.has(data.status)) {
     errors.push(`${file}: status must be active | beta | archived`)
   }

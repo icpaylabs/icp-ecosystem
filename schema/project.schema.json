@@ -72,6 +72,14 @@
       "type": "string",
       "pattern": "^https://.+"
     },
+    "showcaseImages": {
+      "type": "array",
+      "maxItems": 9,
+      "items": {
+        "type": "string",
+        "pattern": "^https://.+"
+      }
+    },
     "socials": {
       "type": "object",
       "additionalProperties": false,
