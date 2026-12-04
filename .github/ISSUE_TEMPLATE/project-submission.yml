@@ -56,10 +56,8 @@ body:
   - type: input
     id: website
     attributes:
-      label: Website (https://)
+      label: Website (optional, https://)
       placeholder: https://example.com
-    validations:
-      required: true
   - type: input
     id: onchain_url
     attributes:

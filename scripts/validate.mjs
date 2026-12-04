@@ -71,8 +71,8 @@ for (const file of files) {
   if (!categoryIds.has(data.category)) {
     errors.push(`${file}: unknown category "${data.category}"`)
   }
-  if (!isHttpsUrl(data.website)) {
-    errors.push(`${file}: website must be a valid https:// URL`)
+  if (data.website !== undefined && data.website !== null && !isHttpsUrl(data.website)) {
+    errors.push(`${file}: website must be null or a valid https:// URL`)
   }
   if (typeof data.onchainUrl !== "string" || !ONCHAIN_URL_RE.test(data.onchainUrl)) {
     errors.push(

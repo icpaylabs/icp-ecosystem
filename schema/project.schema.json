@@ -9,7 +9,6 @@
     "tagline",
     "description",
     "category",
-    "website",
     "onchainUrl",
     "logo",
     "canisters",
@@ -62,7 +61,7 @@
       }
     },
     "website": {
-      "type": "string",
+      "type": ["string", "null"],
       "pattern": "^https://.+"
     },
     "onchainUrl": {
