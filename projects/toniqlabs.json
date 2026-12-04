@@ -1,0 +1,21 @@
+{
+  "id": "toniqlabs",
+  "name": "toniqlabs",
+  "tagline": "We build professional tools and services on the decentralized web",
+  "description": "We build professional tools and services on the decentralized web",
+  "category": "infrastructure",
+  "website": "https://toniqlabs.com/",
+  "onchainUrl": "https://igpeu-waaaa-aaaad-qaava-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/308.jpeg",
+  "canisters": [
+    {
+      "id": "igpeu-waaaa-aaaad-qaava-cai",
+      "name": "toniqlabs Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

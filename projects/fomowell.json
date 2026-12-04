@@ -1,0 +1,36 @@
+{
+  "id": "fomowell",
+  "name": "Fomowell",
+  "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
+  "description": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure and efficient experience…",
+  "category": "defi",
+  "website": "https://btc.fomowell.com/",
+  "onchainUrl": "https://2k4tv-cyaaa-aaaar-bd6ca-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
+  "canisters": [
+    {
+      "id": "2k4tv-cyaaa-aaaar-bd6ca-cai",
+      "name": "Fomowell Canister",
+      "role": "primary"
+    },
+    {
+      "id": "qyzts-uiaaa-aaaar-aw4ca-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "o4zzi-qaaaa-aaaaq-aaeeq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

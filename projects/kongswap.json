@@ -1,0 +1,36 @@
+{
+  "id": "kongswap",
+  "name": "KongSwap",
+  "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+  "description": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+  "category": "defi",
+  "website": "https://kongswap.io/",
+  "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
+  "canisters": [
+    {
+      "id": "maceh-niaaa-aaaaf-bm37q-cai",
+      "name": "KongSwap Canister",
+      "role": "primary"
+    },
+    {
+      "id": "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "o7oak-iyaaa-aaaaq-aadzq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

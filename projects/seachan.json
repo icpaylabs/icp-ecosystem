@@ -1,0 +1,21 @@
+{
+  "id": "seachan",
+  "name": "Seachan",
+  "tagline": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech orien...",
+  "description": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech oriented forum that is to b…",
+  "category": "social",
+  "website": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app/",
+  "onchainUrl": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/153.jpeg",
+  "canisters": [
+    {
+      "id": "th2xf-nyaaa-aaaap-qaitq-cai",
+      "name": "Seachan Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

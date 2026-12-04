@@ -1,0 +1,21 @@
+{
+  "id": "cthulhu-icp",
+  "name": "Cthulhu.icp",
+  "tagline": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
+  "description": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
+  "category": "gaming",
+  "website": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app/",
+  "onchainUrl": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/179.jpeg",
+  "canisters": [
+    {
+      "id": "tznuc-liaaa-aaaag-aa2sq-cai",
+      "name": "Cthulhu.icp Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

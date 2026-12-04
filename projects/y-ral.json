@@ -1,0 +1,31 @@
+{
+  "id": "y-ral",
+  "name": "Y-ral",
+  "tagline": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
+  "description": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
+  "category": "social",
+  "website": "https://yral.com/",
+  "onchainUrl": "https://67bll-riaaa-aaaaq-aaauq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/138.jpeg",
+  "canisters": [
+    {
+      "id": "67bll-riaaa-aaaaq-aaauq-cai",
+      "name": "Y-ral Canister",
+      "role": "primary"
+    },
+    {
+      "id": "6rdgd-kyaaa-aaaaq-aaavq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

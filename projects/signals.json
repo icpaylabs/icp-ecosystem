@@ -1,0 +1,21 @@
+{
+  "id": "signals",
+  "name": "Signals",
+  "tagline": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The mo...",
+  "description": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The more you interact with i…",
+  "category": "social",
+  "website": "https://signalsicp.com/",
+  "onchainUrl": "https://2fydv-iqaaa-aaaak-qap6q-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/124.png",
+  "canisters": [
+    {
+      "id": "2fydv-iqaaa-aaaak-qap6q-cai",
+      "name": "Signals Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

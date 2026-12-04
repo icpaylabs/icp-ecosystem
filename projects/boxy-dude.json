@@ -1,0 +1,21 @@
+{
+  "id": "boxy-dude",
+  "name": "BOXY DUDE",
+  "tagline": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+  "description": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+  "category": "nft",
+  "website": "https://cgnqv-iaaaa-aaaap-qb5uq-cai.icp0.io/",
+  "onchainUrl": "https://cgnqv-iaaaa-aaaap-qb5uq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/397.jpeg",
+  "canisters": [
+    {
+      "id": "cgnqv-iaaaa-aaaap-qb5uq-cai",
+      "name": "BOXY DUDE Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

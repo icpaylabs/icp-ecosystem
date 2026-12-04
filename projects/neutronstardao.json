@@ -1,0 +1,26 @@
+{
+  "id": "neutronstardao",
+  "name": "NeutronStarDAO",
+  "tagline": "A DAO from Neutron Star 👽",
+  "description": "A DAO from Neutron Star 👽",
+  "category": "dao",
+  "website": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
+  "onchainUrl": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
+  "logo": "https://pbs.twimg.com/profile_images/1667104182149718017/5a_sIe5U_400x400.jpg",
+  "canisters": [
+    {
+      "id": "4jwox-pyaaa-aaaar-amjbq-cai",
+      "name": "NeutronStarDAO Canister",
+      "role": "primary"
+    },
+    {
+      "id": "3iq22-xyaaa-aaaar-amjrq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

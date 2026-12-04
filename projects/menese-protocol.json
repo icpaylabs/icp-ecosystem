@@ -1,0 +1,21 @@
+{
+  "id": "menese-protocol",
+  "name": "Menese Protocol",
+  "tagline": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura...",
+  "description": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura Forum & ICP Hub Egypt.",
+  "category": "defi",
+  "website": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io/",
+  "onchainUrl": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1769063310810.jpg",
+  "canisters": [
+    {
+      "id": "cqby3-2qaaa-aaaad-aczdq-cai",
+      "name": "Menese Protocol Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

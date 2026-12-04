@@ -1,0 +1,26 @@
+{
+  "id": "icvc",
+  "name": "ICVC",
+  "tagline": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new...",
+  "description": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new infrastructure standa…",
+  "category": "dao",
+  "website": "https://ic-vc.com/",
+  "onchainUrl": "https://rwbxa-nqaaa-aaaaf-bifjq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756027236282.jpg",
+  "canisters": [
+    {
+      "id": "rwbxa-nqaaa-aaaaf-bifjq-cai",
+      "name": "ICVC Canister",
+      "role": "primary"
+    },
+    {
+      "id": "bpvuy-oaaaa-aaaar-biq2a-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

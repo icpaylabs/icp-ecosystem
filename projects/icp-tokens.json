@@ -1,0 +1,21 @@
+{
+  "id": "icp-tokens",
+  "name": "ICP Tokens",
+  "tagline": "The all-in-one tool for investors within the ICP ecosystem.",
+  "description": "The all-in-one tool for investors within the ICP ecosystem.",
+  "category": "infrastructure",
+  "website": "https://icptokens.net/",
+  "onchainUrl": "https://5bgep-3aaaa-aaaar-a3toq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717508893719565798.png",
+  "canisters": [
+    {
+      "id": "5bgep-3aaaa-aaaar-a3toq-cai",
+      "name": "ICP Tokens Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

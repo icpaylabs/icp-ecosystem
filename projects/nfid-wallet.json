@@ -1,0 +1,36 @@
+{
+  "id": "nfid-wallet",
+  "name": "NFID Wallet",
+  "tagline": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands...",
+  "description": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands worldwide.",
+  "category": "infrastructure",
+  "website": "https://nfid.one/",
+  "onchainUrl": "https://66hym-7iaaa-aaaaf-bm7aa-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753410830974.png",
+  "canisters": [
+    {
+      "id": "66hym-7iaaa-aaaaf-bm7aa-cai",
+      "name": "NFID Wallet Canister",
+      "role": "primary"
+    },
+    {
+      "id": "prkg5-paaaa-aaaaf-aqbia-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "mih44-vaaaa-aaaaq-aaekq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

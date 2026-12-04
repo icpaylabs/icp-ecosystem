@@ -1,0 +1,36 @@
+{
+  "id": "tacodao",
+  "name": "tacodao",
+  "tagline": "The tastiest entrypoint into the ICP ecosystem.",
+  "description": "The tastiest entrypoint into the ICP ecosystem.",
+  "category": "defi",
+  "website": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io/",
+  "onchainUrl": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718664320877140238.jpeg",
+  "canisters": [
+    {
+      "id": "52t5b-iqaaa-aaaal-ai4uq-cai",
+      "name": "tacodao Canister",
+      "role": "primary"
+    },
+    {
+      "id": "lizfz-ryaaa-aaaar-bagsa-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "kknbx-zyaaa-aaaaq-aae4a-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

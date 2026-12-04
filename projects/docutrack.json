@@ -1,0 +1,21 @@
+{
+  "id": "docutrack",
+  "name": "DocuTrack",
+  "tagline": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
+  "description": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
+  "category": "tooling",
+  "website": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io/",
+  "onchainUrl": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753660650689.png",
+  "canisters": [
+    {
+      "id": "wavpu-oiaaa-aaaam-aabuq-cai",
+      "name": "DocuTrack Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

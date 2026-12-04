@@ -1,0 +1,21 @@
+{
+  "id": "ic-dream-whale",
+  "name": "IC Dream whale",
+  "tagline": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+  "description": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+  "category": "nft",
+  "website": "https://t.co/ZXYq2ac5yg",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1547048331398238208/hPFj5MI5_400x400.jpg",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "IC Dream whale Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

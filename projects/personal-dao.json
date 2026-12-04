@@ -1,0 +1,26 @@
+{
+  "id": "personal-dao",
+  "name": "Personal_DAO",
+  "tagline": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app...",
+  "description": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app is yours upon purchase.",
+  "category": "dao",
+  "website": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
+  "onchainUrl": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/265.jpeg",
+  "canisters": [
+    {
+      "id": "ixqp7-kqaaa-aaaaq-aaetq-cai",
+      "name": "Personal_DAO Canister",
+      "role": "primary"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

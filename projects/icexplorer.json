@@ -1,0 +1,36 @@
+{
+  "id": "icexplorer",
+  "name": "ICExplorer",
+  "tagline": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockch...",
+  "description": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockchain ecosystem. We are…",
+  "category": "infrastructure",
+  "website": "https://www.icexplorer.io/",
+  "onchainUrl": "https://m7w7t-haaaa-aaaac-ahdpa-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752057032039634091.jpeg",
+  "canisters": [
+    {
+      "id": "m7w7t-haaaa-aaaac-ahdpa-cai",
+      "name": "ICExplorer Canister",
+      "role": "primary"
+    },
+    {
+      "id": "sdqdc-qaaaa-aaaac-ahnma-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ifwyg-gaaaa-aaaaq-aaeqq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

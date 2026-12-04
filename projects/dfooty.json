@@ -1,0 +1,21 @@
+{
+  "id": "dfooty",
+  "name": "DFOOTY",
+  "tagline": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
+  "description": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
+  "category": "nft",
+  "website": "https://www.dfooty.com/",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1526693646430621696/MjGfjbOu_400x400.jpg",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "DFOOTY Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

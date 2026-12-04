@@ -1,0 +1,36 @@
+{
+  "id": "windoge98",
+  "name": "Windoge98",
+  "tagline": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+  "description": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+  "category": "defi",
+  "website": "https://windoge98.com/#/",
+  "onchainUrl": "https://ow6el-gyaaa-aaaar-av5na-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756410661514.jpg",
+  "canisters": [
+    {
+      "id": "ow6el-gyaaa-aaaar-av5na-cai",
+      "name": "Windoge98 Canister",
+      "role": "primary"
+    },
+    {
+      "id": "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "rh2pm-ryaaa-aaaan-qeniq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

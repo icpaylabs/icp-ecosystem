@@ -1,0 +1,31 @@
+{
+  "id": "aaaaa-aa",
+  "name": "aaaaa-aa ∞",
+  "tagline": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+  "description": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+  "category": "ai",
+  "website": "https://aaaaa-aa.ai/",
+  "onchainUrl": "https://lq5j2-hyaaa-aaaag-atvca-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752136092929087673.png",
+  "canisters": [
+    {
+      "id": "lq5j2-hyaaa-aaaag-atvca-cai",
+      "name": "aaaaa-aa ∞ Canister",
+      "role": "primary"
+    },
+    {
+      "id": "l67es-4iaaa-aaaag-atvda-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

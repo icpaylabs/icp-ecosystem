@@ -1,0 +1,31 @@
+{
+  "id": "tendy",
+  "name": "$TENDY",
+  "tagline": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users o...",
+  "description": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users of the Internet Compute…",
+  "category": "defi",
+  "website": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
+  "onchainUrl": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/268.jpeg",
+  "canisters": [
+    {
+      "id": "6apnh-nqaaa-aaaar-any4a-cai",
+      "name": "$TENDY Canister",
+      "role": "primary"
+    },
+    {
+      "id": "4pdas-zaaaa-aaaan-qdmxa-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "iozql-7iaaa-aaaah-advvq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

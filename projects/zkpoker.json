@@ -1,0 +1,21 @@
+{
+  "id": "zkpoker",
+  "name": "zkPoker",
+  "tagline": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+  "description": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+  "category": "defi",
+  "website": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
+  "onchainUrl": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752062558429106113.png",
+  "canisters": [
+    {
+      "id": "k7gyw-4iaaa-aaaar-bhzhq-cai",
+      "name": "zkPoker Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

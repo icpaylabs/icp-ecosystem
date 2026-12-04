@@ -1,0 +1,26 @@
+{
+  "id": "lift-cash",
+  "name": "lift_cash",
+  "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+  "description": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+  "category": "tooling",
+  "website": "https://lift.cash/",
+  "onchainUrl": "https://3lwol-yyaaa-aaaar-bgmda-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1755769160321.jpg",
+  "canisters": [
+    {
+      "id": "3lwol-yyaaa-aaaar-bgmda-cai",
+      "name": "lift_cash Canister",
+      "role": "primary"
+    },
+    {
+      "id": "jv7ya-gqaaa-aaaaf-ahdoq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

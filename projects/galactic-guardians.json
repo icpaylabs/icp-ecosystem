@@ -1,0 +1,21 @@
+{
+  "id": "galactic-guardians",
+  "name": "Galactic Guardians",
+  "tagline": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+  "description": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+  "category": "nft",
+  "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1507537703335829514/-E7I6t67_400x400.jpg",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "Galactic Guardians Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

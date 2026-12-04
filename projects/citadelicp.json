@@ -1,0 +1,21 @@
+{
+  "id": "citadelicp",
+  "name": "CitadelICP",
+  "tagline": "CITADELICP is the first full-cycle advertising agency managed by the community.",
+  "description": "CITADELICP is the first full-cycle advertising agency managed by the community.",
+  "category": "infrastructure",
+  "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1509624492980645892/m7NNGI3o_400x400.jpg",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "CitadelICP Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

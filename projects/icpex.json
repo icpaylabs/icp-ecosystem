@@ -1,0 +1,36 @@
+{
+  "id": "icpex",
+  "name": "ICPex",
+  "tagline": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
+  "description": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
+  "category": "defi",
+  "website": "https://next.icpex.org/",
+  "onchainUrl": "https://sy7ft-vqaaa-aaaar-bc2sq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519958779.jpg",
+  "canisters": [
+    {
+      "id": "sy7ft-vqaaa-aaaar-bc2sq-cai",
+      "name": "ICPex Canister",
+      "role": "primary"
+    },
+    {
+      "id": "qyzts-uiaaa-aaaar-aw4ca-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "lvfsa-2aaaa-aaaaq-aaeyq-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

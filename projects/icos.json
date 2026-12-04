@@ -1,0 +1,21 @@
+{
+  "id": "icos",
+  "name": "icOS",
+  "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
+  "description": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system built on the Internet Comp…",
+  "category": "infrastructure",
+  "website": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io/",
+  "onchainUrl": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
+  "canisters": [
+    {
+      "id": "viuwh-5iaaa-aaaag-abuta-cai",
+      "name": "icOS Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

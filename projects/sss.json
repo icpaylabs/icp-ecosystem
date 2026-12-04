@@ -1,0 +1,31 @@
+{
+  "id": "sss",
+  "name": "SSS",
+  "tagline": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a syst...",
+  "description": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a system. CEX Experience · D…",
+  "category": "defi",
+  "website": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io/",
+  "onchainUrl": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1771235573670.jpeg",
+  "canisters": [
+    {
+      "id": "vfn5g-waaaa-aaaai-q36nq-cai",
+      "name": "SSS Canister",
+      "role": "primary"
+    },
+    {
+      "id": "6ufqp-yaaaa-aaaac-bbcqq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "32y5t-7yaaa-aaaac-bbcma-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

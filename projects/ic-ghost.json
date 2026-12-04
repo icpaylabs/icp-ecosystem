@@ -1,0 +1,31 @@
+{
+  "id": "ic-ghost",
+  "name": "IC Ghost",
+  "tagline": "GHOST is the first meme coin on ICP.",
+  "description": "GHOST is the first meme coin on ICP.",
+  "category": "nft",
+  "website": "https://icghost.org/",
+  "onchainUrl": "https://fjbi2-fyaaa-aaaan-qanjq-cai.icp0.io",
+  "logo": "https://pbs.twimg.com/profile_images/1742949444352647169/3DhaGY18_400x400.jpg",
+  "canisters": [
+    {
+      "id": "fjbi2-fyaaa-aaaan-qanjq-cai",
+      "name": "IC Ghost Canister",
+      "role": "primary"
+    },
+    {
+      "id": "4c4fd-caaaa-aaaaq-aaa3a-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

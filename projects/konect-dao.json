@@ -1,0 +1,21 @@
+{
+  "id": "konect-dao",
+  "name": "Konectª DAO",
+  "tagline": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a...",
+  "description": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a calendar centered dAp…",
+  "category": "tooling",
+  "website": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io/",
+  "onchainUrl": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086103788087061.jpeg",
+  "canisters": [
+    {
+      "id": "qmtwu-wqaaa-aaaan-qlrya-cai",
+      "name": "Konectª DAO Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

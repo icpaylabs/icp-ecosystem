@@ -1,0 +1,21 @@
+{
+  "id": "wasp",
+  "name": "WASP",
+  "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+  "description": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+  "category": "tooling",
+  "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
+  "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
+  "canisters": [
+    {
+      "id": "uiukd-xyaaa-aaaad-qhonq-cai",
+      "name": "WASP Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

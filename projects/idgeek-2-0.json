@@ -1,0 +1,21 @@
+{
+  "id": "idgeek-2-0",
+  "name": "idGeek 2.0",
+  "tagline": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds...",
+  "description": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds. No access to user as…",
+  "category": "nft",
+  "website": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io/",
+  "onchainUrl": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772468075373.jpg",
+  "canisters": [
+    {
+      "id": "xdtth-dyaaa-aaaah-qc73q-cai",
+      "name": "idGeek 2.0 Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

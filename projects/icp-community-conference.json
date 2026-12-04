@@ -1,0 +1,31 @@
+{
+  "id": "icp-community-conference",
+  "name": "ICP Community Conference",
+  "tagline": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
+  "description": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
+  "category": "infrastructure",
+  "website": "https://www.icp-cc.com/",
+  "onchainUrl": "https://l7ra6-uqaaa-aaaaq-aadea-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717038754746356398.png",
+  "canisters": [
+    {
+      "id": "l7ra6-uqaaa-aaaaq-aadea-cai",
+      "name": "ICP Community Conference Canister",
+      "role": "primary"
+    },
+    {
+      "id": "lrtnw-paaaa-aaaaq-aadfa-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

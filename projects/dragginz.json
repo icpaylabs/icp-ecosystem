@@ -1,0 +1,41 @@
+{
+  "id": "dragginz",
+  "name": "Dragginz",
+  "tagline": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
+  "description": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
+  "category": "gaming",
+  "website": "https://dragginz.io/",
+  "onchainUrl": "https://24t4l-hyaaa-aaaar-ar2rq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/266.jpeg",
+  "canisters": [
+    {
+      "id": "24t4l-hyaaa-aaaar-ar2rq-cai",
+      "name": "Dragginz Canister",
+      "role": "primary"
+    },
+    {
+      "id": "vhrev-7iaaa-aaaaf-ad56q-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "zxeu2-7aaaa-aaaaq-aaafa-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    },
+    {
+      "id": "zfcdd-tqaaa-aaaaq-aaaga-cai",
+      "name": "Canister #4",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #5",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

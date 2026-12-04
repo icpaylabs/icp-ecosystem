@@ -1,0 +1,26 @@
+{
+  "id": "neutrinite",
+  "name": "Neutrinite",
+  "tagline": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-c...",
+  "description": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-chain financial automat…",
+  "category": "defi",
+  "website": "https://neutrinite.io/",
+  "onchainUrl": "https://f54if-eqaaa-aaaaq-aacea-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757477396246.png",
+  "canisters": [
+    {
+      "id": "f54if-eqaaa-aaaaq-aacea-cai",
+      "name": "Neutrinite Canister",
+      "role": "primary"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

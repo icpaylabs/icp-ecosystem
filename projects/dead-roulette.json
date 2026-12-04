@@ -1,0 +1,21 @@
+{
+  "id": "dead-roulette",
+  "name": "DEAD Roulette",
+  "tagline": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the cham...",
+  "description": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the chamber” to increase their…",
+  "category": "defi",
+  "website": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io/",
+  "onchainUrl": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1773615784460.png",
+  "canisters": [
+    {
+      "id": "fsd5n-pyaaa-aaaap-qtkna-cai",
+      "name": "DEAD Roulette Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

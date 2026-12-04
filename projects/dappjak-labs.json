@@ -1,0 +1,21 @@
+{
+  "id": "dappjak-labs",
+  "name": "Dappjak Labs",
+  "tagline": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital...",
+  "description": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital freedom. We build appl…",
+  "category": "infrastructure",
+  "website": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io/",
+  "onchainUrl": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900595932.png",
+  "canisters": [
+    {
+      "id": "5ys3x-aqaaa-aaaam-adevq-cai",
+      "name": "Dappjak Labs Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

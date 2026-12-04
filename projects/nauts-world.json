@@ -1,0 +1,21 @@
+{
+  "id": "nauts-world",
+  "name": "Nauts World",
+  "tagline": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+  "description": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+  "category": "nft",
+  "website": "https://nauts.world/",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1591084589161877504/8E8mZ0pm_400x400.jpg",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "Nauts World Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

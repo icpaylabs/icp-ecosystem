@@ -1,0 +1,26 @@
+{
+  "id": "icx",
+  "name": "ICX",
+  "tagline": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
+  "description": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
+  "category": "social",
+  "website": "https://icx.one/",
+  "onchainUrl": "https://u67kc-jyaaa-aaaaq-aabpq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717542106861048703.png",
+  "canisters": [
+    {
+      "id": "u67kc-jyaaa-aaaaq-aabpq-cai",
+      "name": "ICX Canister",
+      "role": "primary"
+    },
+    {
+      "id": "rffwt-piaaa-aaaaq-aabqq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

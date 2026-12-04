@@ -1,0 +1,21 @@
+{
+  "id": "boom-dao",
+  "name": "BOOM DAO",
+  "tagline": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
+  "description": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
+  "category": "dao",
+  "website": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
+  "onchainUrl": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/8.jpeg",
+  "canisters": [
+    {
+      "id": "u52bf-3qaaa-aaaal-qb5wq-cai",
+      "name": "BOOM DAO Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

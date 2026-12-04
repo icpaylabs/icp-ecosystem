@@ -1,0 +1,31 @@
+{
+  "id": "gold-dao",
+  "name": "Gold DAO",
+  "tagline": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the worl...",
+  "description": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the world to access physical g…",
+  "category": "dao",
+  "website": "https://www.gold-dao.org/",
+  "onchainUrl": "https://tw2vt-hqaaa-aaaaq-aab6a-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/438.jpeg",
+  "canisters": [
+    {
+      "id": "tw2vt-hqaaa-aaaaq-aab6a-cai",
+      "name": "Gold DAO Canister",
+      "role": "primary"
+    },
+    {
+      "id": "tyyy3-4aaaa-aaaaq-aab7a-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

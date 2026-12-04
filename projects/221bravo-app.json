@@ -1,0 +1,21 @@
+{
+  "id": "221bravo-app",
+  "name": "221Bravo.App",
+  "tagline": "A blockchain explorer for ICP and ICRC tokens.",
+  "description": "A blockchain explorer for ICP and ICRC tokens.",
+  "category": "infrastructure",
+  "website": "https://221bravo.app/",
+  "onchainUrl": "https://vrtdr-dyaaa-aaaar-a2exq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717342110289678284.jpeg",
+  "canisters": [
+    {
+      "id": "vrtdr-dyaaa-aaaar-a2exq-cai",
+      "name": "221Bravo.App Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cygnus",
+  "name": "Cygnus",
+  "tagline": "Effortless management of ICP cycle and Canister for the Internet Computer.",
+  "description": "Effortless management of ICP cycle and Canister for the Internet Computer.",
+  "category": "infrastructure",
+  "website": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app/",
+  "onchainUrl": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717343193763118380.png",
+  "canisters": [
+    {
+      "id": "topge-siaaa-aaaai-qns6a-cai",
+      "name": "Cygnus Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

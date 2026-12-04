@@ -1,0 +1,21 @@
+{
+  "id": "crpytotext",
+  "name": "crpytoText",
+  "tagline": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specia...",
+  "description": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specially for the ICP/BTC-ET…",
+  "category": "nft",
+  "website": "https://cryptotext.one/",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1512073879971250176/itI6vSe0_400x400.png",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "crpytoText Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

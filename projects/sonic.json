@@ -1,0 +1,26 @@
+{
+  "id": "sonic",
+  "name": "Sonic",
+  "tagline": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral par...",
+  "description": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral part of the Sonic DAO.",
+  "category": "defi",
+  "website": "https://sonic.ooo/",
+  "onchainUrl": "https://qbizb-wiaaa-aaaaq-aabwq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519615960.jpg",
+  "canisters": [
+    {
+      "id": "qbizb-wiaaa-aaaaq-aabwq-cai",
+      "name": "Sonic Canister",
+      "role": "primary"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

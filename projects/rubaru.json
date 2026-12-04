@@ -1,0 +1,21 @@
+{
+  "id": "rubaru",
+  "name": "RuBaRu",
+  "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+  "description": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+  "category": "dao",
+  "website": "https://rubaru.app/",
+  "onchainUrl": "https://fkrpv-mqaaa-aaaar-ahyra-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
+  "canisters": [
+    {
+      "id": "fkrpv-mqaaa-aaaar-ahyra-cai",
+      "name": "RuBaRu Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

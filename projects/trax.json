@@ -1,0 +1,31 @@
+{
+  "id": "trax",
+  "name": "TRAX",
+  "tagline": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
+  "description": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
+  "category": "tooling",
+  "website": "https://trax.so/",
+  "onchainUrl": "https://ecu3s-hiaaa-aaaaq-aacaq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/413.png",
+  "canisters": [
+    {
+      "id": "ecu3s-hiaaa-aaaaq-aacaq-cai",
+      "name": "TRAX Canister",
+      "role": "primary"
+    },
+    {
+      "id": "emww2-4yaaa-aaaaq-aacbq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

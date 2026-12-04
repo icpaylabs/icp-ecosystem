@@ -1,0 +1,31 @@
+{
+  "id": "waterneuron",
+  "name": "WaterNeuron",
+  "tagline": "The easiest way to liquid stake ICP.",
+  "description": "The easiest way to liquid stake ICP.",
+  "category": "defi",
+  "website": "https://waterneuron.fi/",
+  "onchainUrl": "https://3fudd-diaaa-aaaar-bgmca-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756026998994.jpg",
+  "canisters": [
+    {
+      "id": "3fudd-diaaa-aaaar-bgmca-cai",
+      "name": "WaterNeuron Canister",
+      "role": "primary"
+    },
+    {
+      "id": "jcmow-hyaaa-aaaaq-aadlq-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    },
+    {
+      "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+      "name": "Canister #3",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

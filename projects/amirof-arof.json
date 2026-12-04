@@ -1,0 +1,21 @@
+{
+  "id": "amirof-arof",
+  "name": "AMIROF (AROF)",
+  "tagline": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in...",
+  "description": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in ICP blockchain. We hav…",
+  "category": "nft",
+  "website": "https://info.icpswap.com/nft/canister/details/lrd4y-3yaaa-aaaag-qanrq-cai",
+  "onchainUrl": "https://lrd4y-3yaaa-aaaag-qanrq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/59.jpeg",
+  "canisters": [
+    {
+      "id": "lrd4y-3yaaa-aaaag-qanrq-cai",
+      "name": "AMIROF (AROF) Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

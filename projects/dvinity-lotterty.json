@@ -1,0 +1,21 @@
+{
+  "id": "dvinity-lotterty",
+  "name": "Dvinity Lotterty",
+  "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
+  "description": "Fully on-chain. Fully transparent. Built for token communities.",
+  "category": "defi",
+  "website": "https://dvinity.eu/",
+  "onchainUrl": "https://4zmwe-paaaa-aaaam-qdwxa-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
+  "canisters": [
+    {
+      "id": "4zmwe-paaaa-aaaam-qdwxa-cai",
+      "name": "Dvinity Lotterty Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

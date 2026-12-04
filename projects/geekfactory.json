@@ -1,0 +1,21 @@
+{
+  "id": "geekfactory",
+  "name": "GeekFactory",
+  "tagline": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+  "description": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+  "category": "infrastructure",
+  "website": "https://geekfactory.app/",
+  "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751895272371763701.jpeg",
+  "canisters": [
+    {
+      "id": "nc5pq-taaaa-aaaar-a4d7a-cai",
+      "name": "GeekFactory Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

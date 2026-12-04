@@ -1,0 +1,21 @@
+{
+  "id": "nftgeek",
+  "name": "NFTgeek",
+  "tagline": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+  "description": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+  "category": "tooling",
+  "website": "https://nftgeek.app/",
+  "onchainUrl": "https://t5t44-naaaa-aaaah-qcutq-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/139.jpeg",
+  "canisters": [
+    {
+      "id": "t5t44-naaaa-aaaah-qcutq-cai",
+      "name": "NFTgeek Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

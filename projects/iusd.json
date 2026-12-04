@@ -1,0 +1,21 @@
+{
+  "id": "iusd",
+  "name": "iUSD",
+  "tagline": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
+  "description": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
+  "category": "defi",
+  "website": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app/",
+  "onchainUrl": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app",
+  "logo": "https://pbs.twimg.com/profile_images/1541367151986200576/d2E6HZh7_400x400.jpg",
+  "canisters": [
+    {
+      "id": "mk2a2-miaaa-aaaak-aavra-cai",
+      "name": "iUSD Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

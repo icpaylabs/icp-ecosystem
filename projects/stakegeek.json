@@ -1,0 +1,21 @@
+{
+  "id": "stakegeek",
+  "name": "stakeGeek",
+  "tagline": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rew...",
+  "description": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rewards and keep liquidit…",
+  "category": "defi",
+  "website": "https://stakegeek.app/",
+  "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718274255499564518.png",
+  "canisters": [
+    {
+      "id": "nc5pq-taaaa-aaaar-a4d7a-cai",
+      "name": "stakeGeek Canister",
+      "role": "primary"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}

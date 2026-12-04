@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:09:17.045Z",
+  "generatedAt": "2026-12-04T10:22:58.681Z",
   "stats": {
-    "totalProjects": 5,
+    "totalProjects": 77,
     "featuredProjects": 3,
-    "totalCanisters": 7,
+    "totalCanisters": 147,
     "categoryCounts": {
       "payments": 1,
-      "defi": 1,
-      "infrastructure": 0,
-      "social": 3,
-      "nft": 0,
-      "ai": 0,
-      "tooling": 0,
+      "defi": 20,
+      "infrastructure": 15,
+      "social": 8,
+      "nft": 15,
+      "ai": 2,
+      "tooling": 7,
       "wallets": 0,
-      "gaming": 0,
-      "dao": 0
+      "gaming": 3,
+      "dao": 6
     }
   },
   "categories": [
@@ -175,6 +175,496 @@
       "createdAt": "2026-01-01T00:00:00Z"
     },
     {
+      "id": "tendy",
+      "name": "$TENDY",
+      "tagline": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users o...",
+      "description": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users of the Internet Compute…",
+      "category": "defi",
+      "website": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
+      "onchainUrl": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/268.jpeg",
+      "canisters": [
+        {
+          "id": "6apnh-nqaaa-aaaar-any4a-cai",
+          "name": "$TENDY Canister",
+          "role": "primary"
+        },
+        {
+          "id": "4pdas-zaaaa-aaaan-qdmxa-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "iozql-7iaaa-aaaah-advvq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "221bravo-app",
+      "name": "221Bravo.App",
+      "tagline": "A blockchain explorer for ICP and ICRC tokens.",
+      "description": "A blockchain explorer for ICP and ICRC tokens.",
+      "category": "infrastructure",
+      "website": "https://221bravo.app/",
+      "onchainUrl": "https://vrtdr-dyaaa-aaaar-a2exq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717342110289678284.jpeg",
+      "canisters": [
+        {
+          "id": "vrtdr-dyaaa-aaaar-a2exq-cai",
+          "name": "221Bravo.App Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "8-years-gang",
+      "name": "8 Years Gang",
+      "tagline": "Community NFT for 8-year Neuron owners. We are the guardians of the world's largest DAO, the Network Nervous System (NNS) of Internet Com...",
+      "description": "Community NFT for 8-year Neuron owners. We are the guardians of the world's largest DAO, the Network Nervous System (NNS) of Internet Computer: https://nns.ic0…",
+      "category": "social",
+      "website": "https://4xvtj-3aaaa-aaaaf-asq4a-cai.icp0.io",
+      "onchainUrl": "https://4xvtj-3aaaa-aaaaf-asq4a-cai.icp0.io",
+      "logo": "https://pbs.twimg.com/profile_images/1632037042384252928/h_K7xpCp_400x400.jpg",
+      "canisters": [
+        {
+          "id": "4xvtj-3aaaa-aaaaf-asq4a-cai",
+          "name": "8 Years Gang Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "aaaaa-aa",
+      "name": "aaaaa-aa ∞",
+      "tagline": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+      "description": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+      "category": "ai",
+      "website": "https://aaaaa-aa.ai/",
+      "onchainUrl": "https://lq5j2-hyaaa-aaaag-atvca-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752136092929087673.png",
+      "canisters": [
+        {
+          "id": "lq5j2-hyaaa-aaaag-atvca-cai",
+          "name": "aaaaa-aa ∞ Canister",
+          "role": "primary"
+        },
+        {
+          "id": "l67es-4iaaa-aaaag-atvda-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "amirof-arof",
+      "name": "AMIROF (AROF)",
+      "tagline": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in...",
+      "description": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in ICP blockchain. We hav…",
+      "category": "nft",
+      "website": "https://info.icpswap.com/nft/canister/details/lrd4y-3yaaa-aaaag-qanrq-cai",
+      "onchainUrl": "https://lrd4y-3yaaa-aaaag-qanrq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/59.jpeg",
+      "canisters": [
+        {
+          "id": "lrd4y-3yaaa-aaaag-qanrq-cai",
+          "name": "AMIROF (AROF) Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "babble",
+      "name": "Babble",
+      "tagline": "Babble is a fun and intuitive open community video chat all hosted on the Internet Computer.",
+      "description": "Babble is a fun and intuitive open community video chat all hosted on the Internet Computer.",
+      "category": "tooling",
+      "website": "https://coynw-4qaaa-aaaal-qbgwq-cai.ic0.app/",
+      "onchainUrl": "https://coynw-4qaaa-aaaal-qbgwq-cai.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1591270549514293255/p31uAASJ_400x400.jpg",
+      "canisters": [
+        {
+          "id": "coynw-4qaaa-aaaal-qbgwq-cai",
+          "name": "Babble Canister",
+          "role": "primary"
+        },
+        {
+          "id": "udkjh-5iaaa-aaaag-qa3nq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "boom-dao",
+      "name": "BOOM DAO",
+      "tagline": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
+      "description": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
+      "category": "dao",
+      "website": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
+      "onchainUrl": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/8.jpeg",
+      "canisters": [
+        {
+          "id": "u52bf-3qaaa-aaaal-qb5wq-cai",
+          "name": "BOOM DAO Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "boxy-dude",
+      "name": "BOXY DUDE",
+      "tagline": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+      "description": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+      "category": "nft",
+      "website": "https://cgnqv-iaaaa-aaaap-qb5uq-cai.icp0.io/",
+      "onchainUrl": "https://cgnqv-iaaaa-aaaap-qb5uq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/397.jpeg",
+      "canisters": [
+        {
+          "id": "cgnqv-iaaaa-aaaap-qb5uq-cai",
+          "name": "BOXY DUDE Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "chainkeyx",
+      "name": "ChainKeyX",
+      "tagline": "A non custodian neobank for #bitcoin and ethereum ecosystem on #icp.",
+      "description": "A non custodian neobank for #bitcoin and ethereum ecosystem on #icp.",
+      "category": "defi",
+      "website": "https://4o4fw-4yaaa-aaaar-a2ffq-cai.icp0.io",
+      "onchainUrl": "https://4o4fw-4yaaa-aaaar-a2ffq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/446.jpeg",
+      "canisters": [
+        {
+          "id": "4o4fw-4yaaa-aaaar-a2ffq-cai",
+          "name": "ChainKeyX Canister",
+          "role": "primary"
+        },
+        {
+          "id": "vzhuv-eyaaa-aaaar-a2pha-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "citadelicp",
+      "name": "CitadelICP",
+      "tagline": "CITADELICP is the first full-cycle advertising agency managed by the community.",
+      "description": "CITADELICP is the first full-cycle advertising agency managed by the community.",
+      "category": "infrastructure",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1509624492980645892/m7NNGI3o_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "CitadelICP Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "ckhedge",
+      "name": "ckHEDGE",
+      "tagline": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing cryp...",
+      "description": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing crypto volatility.",
+      "category": "defi",
+      "website": "https://ckhedge.finance/",
+      "onchainUrl": "https://zmgig-haaaa-aaaar-ayd6a-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/452.jpeg",
+      "canisters": [
+        {
+          "id": "zmgig-haaaa-aaaar-ayd6a-cai",
+          "name": "ckHEDGE Canister",
+          "role": "primary"
+        },
+        {
+          "id": "yj43m-piaaa-aaaar-ayija-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "cosmo-gem",
+      "name": "Cosmo-Gem",
+      "tagline": "100 gems created by watcher and AI. They are the origin of the story and harbor mysterious life forces. The Cosmo-Gem project has a story...",
+      "description": "100 gems created by watcher and AI. They are the origin of the story and harbor mysterious life forces. The Cosmo-Gem project has a story; NFTs are released ac…",
+      "category": "nft",
+      "website": "https://linktr.ee/cosmogem",
+      "onchainUrl": "https://exwqn-uaaaa-aaaaf-qaeaa-cai.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1605656919443525633/yEDUL6dE_400x400.jpg",
+      "canisters": [
+        {
+          "id": "exwqn-uaaaa-aaaaf-qaeaa-cai",
+          "name": "Cosmo-Gem Canister",
+          "role": "primary"
+        },
+        {
+          "id": "6hsbt-vqaaa-aaaaf-aaafq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ly3jt-paaaa-aaaaf-aqzka-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "crpytotext",
+      "name": "crpytoText",
+      "tagline": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specia...",
+      "description": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specially for the ICP/BTC-ET…",
+      "category": "nft",
+      "website": "https://cryptotext.one/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1512073879971250176/itI6vSe0_400x400.png",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "crpytoText Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "cthulhu-icp",
+      "name": "Cthulhu.icp",
+      "tagline": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
+      "description": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
+      "category": "gaming",
+      "website": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app/",
+      "onchainUrl": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/179.jpeg",
+      "canisters": [
+        {
+          "id": "tznuc-liaaa-aaaag-aa2sq-cai",
+          "name": "Cthulhu.icp Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "cygnus",
+      "name": "Cygnus",
+      "tagline": "Effortless management of ICP cycle and Canister for the Internet Computer.",
+      "description": "Effortless management of ICP cycle and Canister for the Internet Computer.",
+      "category": "infrastructure",
+      "website": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app/",
+      "onchainUrl": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717343193763118380.png",
+      "canisters": [
+        {
+          "id": "topge-siaaa-aaaai-qns6a-cai",
+          "name": "Cygnus Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "dappjak-labs",
+      "name": "Dappjak Labs",
+      "tagline": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital...",
+      "description": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital freedom. We build appl…",
+      "category": "infrastructure",
+      "website": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io/",
+      "onchainUrl": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900595932.png",
+      "canisters": [
+        {
+          "id": "5ys3x-aqaaa-aaaam-adevq-cai",
+          "name": "Dappjak Labs Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "dead-roulette",
+      "name": "DEAD Roulette",
+      "tagline": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the cham...",
+      "description": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the chamber” to increase their…",
+      "category": "defi",
+      "website": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io/",
+      "onchainUrl": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1773615784460.png",
+      "canisters": [
+        {
+          "id": "fsd5n-pyaaa-aaaap-qtkna-cai",
+          "name": "DEAD Roulette Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "dfooty",
+      "name": "DFOOTY",
+      "tagline": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
+      "description": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
+      "category": "nft",
+      "website": "https://www.dfooty.com/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1526693646430621696/MjGfjbOu_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "DFOOTY Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "docutrack",
+      "name": "DocuTrack",
+      "tagline": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
+      "description": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
+      "category": "tooling",
+      "website": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io/",
+      "onchainUrl": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753660650689.png",
+      "canisters": [
+        {
+          "id": "wavpu-oiaaa-aaaam-aabuq-cai",
+          "name": "DocuTrack Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "dragginz",
+      "name": "Dragginz",
+      "tagline": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
+      "description": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
+      "category": "gaming",
+      "website": "https://dragginz.io/",
+      "onchainUrl": "https://24t4l-hyaaa-aaaar-ar2rq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/266.jpeg",
+      "canisters": [
+        {
+          "id": "24t4l-hyaaa-aaaar-ar2rq-cai",
+          "name": "Dragginz Canister",
+          "role": "primary"
+        },
+        {
+          "id": "vhrev-7iaaa-aaaaf-ad56q-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "zxeu2-7aaaa-aaaaq-aaafa-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "zfcdd-tqaaa-aaaaq-aaaga-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #5",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
       "id": "dscvr",
       "name": "DSCVR",
       "tagline": "Web3 social content platform with communities, feeds, and creator rewards",
@@ -199,6 +689,1119 @@
       "featured": false,
       "verified": true,
       "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "dvinity-lotterty",
+      "name": "Dvinity Lotterty",
+      "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
+      "description": "Fully on-chain. Fully transparent. Built for token communities.",
+      "category": "defi",
+      "website": "https://dvinity.eu/",
+      "onchainUrl": "https://4zmwe-paaaa-aaaam-qdwxa-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
+      "canisters": [
+        {
+          "id": "4zmwe-paaaa-aaaam-qdwxa-cai",
+          "name": "Dvinity Lotterty Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "elna-ai",
+      "name": "ELNA AI",
+      "tagline": "ELNA is a community-driven decentralised AI agent creation platform that bridges the gap between the development, creation and monetisati...",
+      "description": "ELNA is a community-driven decentralised AI agent creation platform that bridges the gap between the development, creation and monetisation of AI agents on the…",
+      "category": "infrastructure",
+      "website": "https://dapp.elna.ai/",
+      "onchainUrl": "https://gemj7-oyaaa-aaaaq-aacnq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751830857454430752.jpeg",
+      "canisters": [
+        {
+          "id": "gemj7-oyaaa-aaaaq-aacnq-cai",
+          "name": "ELNA AI Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "fomowell",
+      "name": "Fomowell",
+      "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
+      "description": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure and efficient experience…",
+      "category": "defi",
+      "website": "https://btc.fomowell.com/",
+      "onchainUrl": "https://2k4tv-cyaaa-aaaar-bd6ca-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
+      "canisters": [
+        {
+          "id": "2k4tv-cyaaa-aaaar-bd6ca-cai",
+          "name": "Fomowell Canister",
+          "role": "primary"
+        },
+        {
+          "id": "qyzts-uiaaa-aaaar-aw4ca-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "o4zzi-qaaaa-aaaaq-aaeeq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "galactic-guardians",
+      "name": "Galactic Guardians",
+      "tagline": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+      "description": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+      "category": "nft",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1507537703335829514/-E7I6t67_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "Galactic Guardians Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "geekfactory",
+      "name": "GeekFactory",
+      "tagline": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+      "description": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+      "category": "infrastructure",
+      "website": "https://geekfactory.app/",
+      "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751895272371763701.jpeg",
+      "canisters": [
+        {
+          "id": "nc5pq-taaaa-aaaar-a4d7a-cai",
+          "name": "GeekFactory Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "gnight-punks",
+      "name": "GNight Punks",
+      "tagline": "Multi-Chain Web3 Community featuring Clean night mode 'pixel punks' with grey skin-tones and vibrant night light colors 🚀🌕🎶",
+      "description": "Multi-Chain Web3 Community featuring Clean night mode 'pixel punks' with grey skin-tones and vibrant night light colors 🚀🌕🎶",
+      "category": "nft",
+      "website": "https://gnightpunks.com/",
+      "onchainUrl": "https://oo3y5-mqaaa-aaaar-atutq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/21.jpeg",
+      "canisters": [
+        {
+          "id": "oo3y5-mqaaa-aaaar-atutq-cai",
+          "name": "GNight Punks Canister",
+          "role": "primary"
+        },
+        {
+          "id": "lz4bg-hyaaa-aaaar-aeofq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "gold-dao",
+      "name": "Gold DAO",
+      "tagline": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the worl...",
+      "description": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the world to access physical g…",
+      "category": "dao",
+      "website": "https://www.gold-dao.org/",
+      "onchainUrl": "https://tw2vt-hqaaa-aaaaq-aab6a-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/438.jpeg",
+      "canisters": [
+        {
+          "id": "tw2vt-hqaaa-aaaaq-aab6a-cai",
+          "name": "Gold DAO Canister",
+          "role": "primary"
+        },
+        {
+          "id": "tyyy3-4aaaa-aaaaq-aab7a-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "ic-dream-whale",
+      "name": "IC Dream whale",
+      "tagline": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+      "description": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+      "category": "nft",
+      "website": "https://t.co/ZXYq2ac5yg",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1547048331398238208/hPFj5MI5_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "IC Dream whale Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "ic-genesis-saorsa-labs",
+      "name": "IC Genesis | Saorsa Labs",
+      "tagline": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the...",
+      "description": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the ‘Genesis’ of the Inter…",
+      "category": "nft",
+      "website": "https://x3ruu-5iaaa-aaaad-qby4a-cai.ic.fleek.co/ICG_Prelaunch2.html#",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1514499687050629120/G56VwOGT_400x400.jpg",
+      "canisters": [
+        {
+          "id": "x3ruu-5iaaa-aaaad-qby4a-cai",
+          "name": "IC Genesis | Saorsa Labs Canister",
+          "role": "primary"
+        },
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "ic-ghost",
+      "name": "IC Ghost",
+      "tagline": "GHOST is the first meme coin on ICP.",
+      "description": "GHOST is the first meme coin on ICP.",
+      "category": "nft",
+      "website": "https://icghost.org/",
+      "onchainUrl": "https://fjbi2-fyaaa-aaaan-qanjq-cai.icp0.io",
+      "logo": "https://pbs.twimg.com/profile_images/1742949444352647169/3DhaGY18_400x400.jpg",
+      "canisters": [
+        {
+          "id": "fjbi2-fyaaa-aaaan-qanjq-cai",
+          "name": "IC Ghost Canister",
+          "role": "primary"
+        },
+        {
+          "id": "4c4fd-caaaa-aaaaq-aaa3a-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icexplorer",
+      "name": "ICExplorer",
+      "tagline": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockch...",
+      "description": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockchain ecosystem. We are…",
+      "category": "infrastructure",
+      "website": "https://www.icexplorer.io/",
+      "onchainUrl": "https://m7w7t-haaaa-aaaac-ahdpa-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752057032039634091.jpeg",
+      "canisters": [
+        {
+          "id": "m7w7t-haaaa-aaaac-ahdpa-cai",
+          "name": "ICExplorer Canister",
+          "role": "primary"
+        },
+        {
+          "id": "sdqdc-qaaaa-aaaac-ahnma-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ifwyg-gaaaa-aaaaq-aaeqq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icos",
+      "name": "icOS",
+      "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
+      "description": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system built on the Internet Comp…",
+      "category": "infrastructure",
+      "website": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io/",
+      "onchainUrl": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
+      "canisters": [
+        {
+          "id": "viuwh-5iaaa-aaaag-abuta-cai",
+          "name": "icOS Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icp-community-conference",
+      "name": "ICP Community Conference",
+      "tagline": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
+      "description": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
+      "category": "infrastructure",
+      "website": "https://www.icp-cc.com/",
+      "onchainUrl": "https://l7ra6-uqaaa-aaaaq-aadea-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717038754746356398.png",
+      "canisters": [
+        {
+          "id": "l7ra6-uqaaa-aaaaq-aadea-cai",
+          "name": "ICP Community Conference Canister",
+          "role": "primary"
+        },
+        {
+          "id": "lrtnw-paaaa-aaaaq-aadfa-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icp-tokens",
+      "name": "ICP Tokens",
+      "tagline": "The all-in-one tool for investors within the ICP ecosystem.",
+      "description": "The all-in-one tool for investors within the ICP ecosystem.",
+      "category": "infrastructure",
+      "website": "https://icptokens.net/",
+      "onchainUrl": "https://5bgep-3aaaa-aaaar-a3toq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717508893719565798.png",
+      "canisters": [
+        {
+          "id": "5bgep-3aaaa-aaaar-a3toq-cai",
+          "name": "ICP Tokens Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icpex",
+      "name": "ICPex",
+      "tagline": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
+      "description": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
+      "category": "defi",
+      "website": "https://next.icpex.org/",
+      "onchainUrl": "https://sy7ft-vqaaa-aaaar-bc2sq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519958779.jpg",
+      "canisters": [
+        {
+          "id": "sy7ft-vqaaa-aaaar-bc2sq-cai",
+          "name": "ICPex Canister",
+          "role": "primary"
+        },
+        {
+          "id": "qyzts-uiaaa-aaaar-aw4ca-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "lvfsa-2aaaa-aaaaq-aaeyq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icplatypus",
+      "name": "ICPlatypus",
+      "tagline": "10,000 Platypus NFTs. Future = P2E + Stake + Lifecycles + Breeding + Tokens.",
+      "description": "10,000 Platypus NFTs. Future = P2E + Stake + Lifecycles + Breeding + Tokens.",
+      "category": "nft",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1516524571859378178/l_nyjwWl_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "ICPlatypus Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icvc",
+      "name": "ICVC",
+      "tagline": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new...",
+      "description": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new infrastructure standa…",
+      "category": "dao",
+      "website": "https://ic-vc.com/",
+      "onchainUrl": "https://rwbxa-nqaaa-aaaaf-bifjq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756027236282.jpg",
+      "canisters": [
+        {
+          "id": "rwbxa-nqaaa-aaaaf-bifjq-cai",
+          "name": "ICVC Canister",
+          "role": "primary"
+        },
+        {
+          "id": "bpvuy-oaaaa-aaaar-biq2a-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icx",
+      "name": "ICX",
+      "tagline": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
+      "description": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
+      "category": "social",
+      "website": "https://icx.one/",
+      "onchainUrl": "https://u67kc-jyaaa-aaaaq-aabpq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717542106861048703.png",
+      "canisters": [
+        {
+          "id": "u67kc-jyaaa-aaaaq-aabpq-cai",
+          "name": "ICX Canister",
+          "role": "primary"
+        },
+        {
+          "id": "rffwt-piaaa-aaaaq-aabqq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "idgeek-2-0",
+      "name": "idGeek 2.0",
+      "tagline": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds...",
+      "description": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds. No access to user as…",
+      "category": "nft",
+      "website": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io/",
+      "onchainUrl": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772468075373.jpg",
+      "canisters": [
+        {
+          "id": "xdtth-dyaaa-aaaah-qc73q-cai",
+          "name": "idGeek 2.0 Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "internetcomputers",
+      "name": "internetcomputers",
+      "tagline": "ICPCS is an upcoming collection of 7,777 virtual PCs on the Internet Computer. Holders of ICPCS will be granted governance over the proje...",
+      "description": "ICPCS is an upcoming collection of 7,777 virtual PCs on the Internet Computer. Holders of ICPCS will be granted governance over the project, as well as beta ac…",
+      "category": "nft",
+      "website": "https://icpcs.io/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1493659248311558144/Ny820I0q_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "internetcomputers Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "iusd",
+      "name": "iUSD",
+      "tagline": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
+      "description": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
+      "category": "defi",
+      "website": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app/",
+      "onchainUrl": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1541367151986200576/d2E6HZh7_400x400.jpg",
+      "canisters": [
+        {
+          "id": "mk2a2-miaaa-aaaak-aavra-cai",
+          "name": "iUSD Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "kinic",
+      "name": "Kinic",
+      "tagline": "Search re-imagined for web3. Front-end canister explorer.",
+      "description": "Search re-imagined for web3. Front-end canister explorer.",
+      "category": "infrastructure",
+      "website": "https://kinic.io/",
+      "onchainUrl": "https://73mez-iiaaa-aaaaq-aaasq-cai.icp0.io",
+      "logo": "https://pbs.twimg.com/profile_images/1534479688948584450/daoq_bz8_400x400.jpg",
+      "canisters": [
+        {
+          "id": "73mez-iiaaa-aaaaq-aaasq-cai",
+          "name": "Kinic Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "konect-dao",
+      "name": "Konectª DAO",
+      "tagline": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a...",
+      "description": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a calendar centered dAp…",
+      "category": "tooling",
+      "website": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io/",
+      "onchainUrl": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086103788087061.jpeg",
+      "canisters": [
+        {
+          "id": "qmtwu-wqaaa-aaaan-qlrya-cai",
+          "name": "Konectª DAO Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "kongswap",
+      "name": "KongSwap",
+      "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+      "description": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+      "category": "defi",
+      "website": "https://kongswap.io/",
+      "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
+      "canisters": [
+        {
+          "id": "maceh-niaaa-aaaaf-bm37q-cai",
+          "name": "KongSwap Canister",
+          "role": "primary"
+        },
+        {
+          "id": "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "o7oak-iyaaa-aaaaq-aadzq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "lift-cash",
+      "name": "lift_cash",
+      "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+      "description": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+      "category": "tooling",
+      "website": "https://lift.cash/",
+      "onchainUrl": "https://3lwol-yyaaa-aaaar-bgmda-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1755769160321.jpg",
+      "canisters": [
+        {
+          "id": "3lwol-yyaaa-aaaar-bgmda-cai",
+          "name": "lift_cash Canister",
+          "role": "primary"
+        },
+        {
+          "id": "jv7ya-gqaaa-aaaaf-ahdoq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "menese-protocol",
+      "name": "Menese Protocol",
+      "tagline": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura...",
+      "description": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura Forum & ICP Hub Egypt.",
+      "category": "defi",
+      "website": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io/",
+      "onchainUrl": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1769063310810.jpg",
+      "canisters": [
+        {
+          "id": "cqby3-2qaaa-aaaad-aczdq-cai",
+          "name": "Menese Protocol Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "nauts-world",
+      "name": "Nauts World",
+      "tagline": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+      "description": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+      "category": "nft",
+      "website": "https://nauts.world/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1591084589161877504/8E8mZ0pm_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "Nauts World Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "neutrinite",
+      "name": "Neutrinite",
+      "tagline": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-c...",
+      "description": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-chain financial automat…",
+      "category": "defi",
+      "website": "https://neutrinite.io/",
+      "onchainUrl": "https://f54if-eqaaa-aaaaq-aacea-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757477396246.png",
+      "canisters": [
+        {
+          "id": "f54if-eqaaa-aaaaq-aacea-cai",
+          "name": "Neutrinite Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "neutronstardao",
+      "name": "NeutronStarDAO",
+      "tagline": "A DAO from Neutron Star 👽",
+      "description": "A DAO from Neutron Star 👽",
+      "category": "dao",
+      "website": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
+      "onchainUrl": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
+      "logo": "https://pbs.twimg.com/profile_images/1667104182149718017/5a_sIe5U_400x400.jpg",
+      "canisters": [
+        {
+          "id": "4jwox-pyaaa-aaaar-amjbq-cai",
+          "name": "NeutronStarDAO Canister",
+          "role": "primary"
+        },
+        {
+          "id": "3iq22-xyaaa-aaaar-amjrq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "nfid-wallet",
+      "name": "NFID Wallet",
+      "tagline": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands...",
+      "description": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands worldwide.",
+      "category": "infrastructure",
+      "website": "https://nfid.one/",
+      "onchainUrl": "https://66hym-7iaaa-aaaaf-bm7aa-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753410830974.png",
+      "canisters": [
+        {
+          "id": "66hym-7iaaa-aaaaf-bm7aa-cai",
+          "name": "NFID Wallet Canister",
+          "role": "primary"
+        },
+        {
+          "id": "prkg5-paaaa-aaaaf-aqbia-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "mih44-vaaaa-aaaaq-aaekq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "nftgeek",
+      "name": "NFTgeek",
+      "tagline": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+      "description": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+      "category": "tooling",
+      "website": "https://nftgeek.app/",
+      "onchainUrl": "https://t5t44-naaaa-aaaah-qcutq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/139.jpeg",
+      "canisters": [
+        {
+          "id": "t5t44-naaaa-aaaah-qcutq-cai",
+          "name": "NFTgeek Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "onicai",
+      "name": "onicai",
+      "tagline": "onicai is the premier Decentralized AI solutions developer house with a track record of technical breakthroughs, AI product releases, and...",
+      "description": "onicai is the premier Decentralized AI solutions developer house with a track record of technical breakthroughs, AI product releases, and successfully delivere…",
+      "category": "ai",
+      "website": "https://www.onicai.com/",
+      "onchainUrl": "https://mepna-eqaaa-aaaar-bclua-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772480472346.jpg",
+      "canisters": [
+        {
+          "id": "mepna-eqaaa-aaaar-bclua-cai",
+          "name": "onicai Canister",
+          "role": "primary"
+        },
+        {
+          "id": "gxhuz-sqaaa-aaaar-ac6la-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "bp6pm-yiaaa-aaaaq-aafba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "outpost",
+      "name": "Outpost",
+      "tagline": "Together we're building a novel metaverse hub connecting 100's of Web 3.0 projects & welcoming the next wave of early adopters to the fut...",
+      "description": "Together we're building a novel metaverse hub connecting 100's of Web 3.0 projects & welcoming the next wave of early adopters to the future of the internet.",
+      "category": "gaming",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "logo": "https://pbs.twimg.com/profile_images/1516820849403338755/ikRSuYl6_400x400.jpg",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "Outpost Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "personal-dao",
+      "name": "Personal_DAO",
+      "tagline": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app...",
+      "description": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app is yours upon purchase.",
+      "category": "dao",
+      "website": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
+      "onchainUrl": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/265.jpeg",
+      "canisters": [
+        {
+          "id": "ixqp7-kqaaa-aaaaq-aaetq-cai",
+          "name": "Personal_DAO Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "querio",
+      "name": "querio",
+      "tagline": "Querio is a search engine of exceptional speed and accuracy that empowers its users to search over the Internet Computer.",
+      "description": "Querio is a search engine of exceptional speed and accuracy that empowers its users to search over the Internet Computer.",
+      "category": "infrastructure",
+      "website": "https://querio.io/",
+      "onchainUrl": "https://vi5vh-wyaaa-aaaan-qizxa-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/272.png",
+      "canisters": [
+        {
+          "id": "vi5vh-wyaaa-aaaan-qizxa-cai",
+          "name": "querio Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "rubaru",
+      "name": "RuBaRu",
+      "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+      "description": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+      "category": "dao",
+      "website": "https://rubaru.app/",
+      "onchainUrl": "https://fkrpv-mqaaa-aaaar-ahyra-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
+      "canisters": [
+        {
+          "id": "fkrpv-mqaaa-aaaar-ahyra-cai",
+          "name": "RuBaRu Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "seachan",
+      "name": "Seachan",
+      "tagline": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech orien...",
+      "description": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech oriented forum that is to b…",
+      "category": "social",
+      "website": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app/",
+      "onchainUrl": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/153.jpeg",
+      "canisters": [
+        {
+          "id": "th2xf-nyaaa-aaaap-qaitq-cai",
+          "name": "Seachan Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "signals",
+      "name": "Signals",
+      "tagline": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The mo...",
+      "description": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The more you interact with i…",
+      "category": "social",
+      "website": "https://signalsicp.com/",
+      "onchainUrl": "https://2fydv-iqaaa-aaaak-qap6q-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/124.png",
+      "canisters": [
+        {
+          "id": "2fydv-iqaaa-aaaak-qap6q-cai",
+          "name": "Signals Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "sneed",
+      "name": "SNEED",
+      "tagline": "A 'blank canvas' #SNS DAO on the Internet Computer Protocol #ICP. Non-inflationary, decentralized, and secure. By the community, for the...",
+      "description": "A 'blank canvas' #SNS DAO on the Internet Computer Protocol #ICP. Non-inflationary, decentralized, and secure. By the community, for the community.",
+      "category": "defi",
+      "website": "https://icsneed.com/",
+      "onchainUrl": "https://aury7-ryaaa-aaaar-auzia-cai.icp0.io",
+      "logo": "https://pbs.twimg.com/profile_images/1735373335326769152/u_ot_KML_400x400.png",
+      "canisters": [
+        {
+          "id": "aury7-ryaaa-aaaar-auzia-cai",
+          "name": "SNEED Canister",
+          "role": "primary"
+        },
+        {
+          "id": "hvgxa-wqaaa-aaaaq-aacia-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic",
+      "tagline": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral par...",
+      "description": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral part of the Sonic DAO.",
+      "category": "defi",
+      "website": "https://sonic.ooo/",
+      "onchainUrl": "https://qbizb-wiaaa-aaaaq-aabwq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519615960.jpg",
+      "canisters": [
+        {
+          "id": "qbizb-wiaaa-aaaaq-aabwq-cai",
+          "name": "Sonic Canister",
+          "role": "primary"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "sss",
+      "name": "SSS",
+      "tagline": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a syst...",
+      "description": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a system. CEX Experience · D…",
+      "category": "defi",
+      "website": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io/",
+      "onchainUrl": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1771235573670.jpeg",
+      "canisters": [
+        {
+          "id": "vfn5g-waaaa-aaaai-q36nq-cai",
+          "name": "SSS Canister",
+          "role": "primary"
+        },
+        {
+          "id": "6ufqp-yaaaa-aaaac-bbcqq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "32y5t-7yaaa-aaaac-bbcma-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "stakegeek",
+      "name": "stakeGeek",
+      "tagline": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rew...",
+      "description": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rewards and keep liquidit…",
+      "category": "defi",
+      "website": "https://stakegeek.app/",
+      "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718274255499564518.png",
+      "canisters": [
+        {
+          "id": "nc5pq-taaaa-aaaar-a4d7a-cai",
+          "name": "stakeGeek Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "tacodao",
+      "name": "tacodao",
+      "tagline": "The tastiest entrypoint into the ICP ecosystem.",
+      "description": "The tastiest entrypoint into the ICP ecosystem.",
+      "category": "defi",
+      "website": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io/",
+      "onchainUrl": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718664320877140238.jpeg",
+      "canisters": [
+        {
+          "id": "52t5b-iqaaa-aaaal-ai4uq-cai",
+          "name": "tacodao Canister",
+          "role": "primary"
+        },
+        {
+          "id": "lizfz-ryaaa-aaaar-bagsa-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "kknbx-zyaaa-aaaaq-aae4a-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
     },
     {
       "id": "taggr",
@@ -228,6 +1831,255 @@
       "featured": false,
       "verified": true,
       "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "toniqlabs",
+      "name": "toniqlabs",
+      "tagline": "We build professional tools and services on the decentralized web",
+      "description": "We build professional tools and services on the decentralized web",
+      "category": "infrastructure",
+      "website": "https://toniqlabs.com/",
+      "onchainUrl": "https://igpeu-waaaa-aaaad-qaava-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/308.jpeg",
+      "canisters": [
+        {
+          "id": "igpeu-waaaa-aaaad-qaava-cai",
+          "name": "toniqlabs Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "toolkit",
+      "name": "Toolkit ∞",
+      "tagline": "The driving force that unites governance, projects, and collaboration. Fostering innovation, connectivity, and decentralized growth on th...",
+      "description": "The driving force that unites governance, projects, and collaboration. Fostering innovation, connectivity, and decentralized growth on the Internet Computer.",
+      "category": "infrastructure",
+      "website": "https://ic-toolkit.app/",
+      "onchainUrl": "https://wprdh-xyaaa-aaaaf-bmziq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751894846257649795.jpeg",
+      "canisters": [
+        {
+          "id": "wprdh-xyaaa-aaaaf-bmziq-cai",
+          "name": "Toolkit ∞ Canister",
+          "role": "primary"
+        },
+        {
+          "id": "tjknq-jqaaa-aaaaf-abekq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "trax",
+      "name": "TRAX",
+      "tagline": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
+      "description": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
+      "category": "tooling",
+      "website": "https://trax.so/",
+      "onchainUrl": "https://ecu3s-hiaaa-aaaaq-aacaq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/413.png",
+      "canisters": [
+        {
+          "id": "ecu3s-hiaaa-aaaaq-aacaq-cai",
+          "name": "TRAX Canister",
+          "role": "primary"
+        },
+        {
+          "id": "emww2-4yaaa-aaaaq-aacbq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "wasp",
+      "name": "WASP",
+      "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+      "description": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+      "category": "tooling",
+      "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
+      "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
+      "canisters": [
+        {
+          "id": "uiukd-xyaaa-aaaad-qhonq-cai",
+          "name": "WASP Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "waterneuron",
+      "name": "WaterNeuron",
+      "tagline": "The easiest way to liquid stake ICP.",
+      "description": "The easiest way to liquid stake ICP.",
+      "category": "defi",
+      "website": "https://waterneuron.fi/",
+      "onchainUrl": "https://3fudd-diaaa-aaaar-bgmca-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756026998994.jpg",
+      "canisters": [
+        {
+          "id": "3fudd-diaaa-aaaar-bgmca-cai",
+          "name": "WaterNeuron Canister",
+          "role": "primary"
+        },
+        {
+          "id": "jcmow-hyaaa-aaaaq-aadlq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "windoge98",
+      "name": "Windoge98",
+      "tagline": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+      "description": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+      "category": "defi",
+      "website": "https://windoge98.com/#/",
+      "onchainUrl": "https://ow6el-gyaaa-aaaar-av5na-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756410661514.jpg",
+      "canisters": [
+        {
+          "id": "ow6el-gyaaa-aaaar-av5na-cai",
+          "name": "Windoge98 Canister",
+          "role": "primary"
+        },
+        {
+          "id": "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "rh2pm-ryaaa-aaaan-qeniq-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #4",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "y-ral",
+      "name": "Y-ral",
+      "tagline": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
+      "description": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
+      "category": "social",
+      "website": "https://yral.com/",
+      "onchainUrl": "https://67bll-riaaa-aaaaq-aaauq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/138.jpeg",
+      "canisters": [
+        {
+          "id": "67bll-riaaa-aaaaq-aaauq-cai",
+          "name": "Y-ral Canister",
+          "role": "primary"
+        },
+        {
+          "id": "6rdgd-kyaaa-aaaaq-aaavq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "yuku",
+      "name": "Yuku",
+      "tagline": "Yuku AI Web3 Platform: Your Gateway to NFTs, 3D Space and AI Avatar!",
+      "description": "Yuku AI Web3 Platform: Your Gateway to NFTs, 3D Space and AI Avatar!",
+      "category": "nft",
+      "website": "https://yuku.app/",
+      "onchainUrl": "https://cj5nf-5yaaa-aaaaq-aacxq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717085803396014479.jpeg",
+      "canisters": [
+        {
+          "id": "cj5nf-5yaaa-aaaaq-aacxq-cai",
+          "name": "Yuku Canister",
+          "role": "primary"
+        },
+        {
+          "id": "atbfz-diaaa-aaaaq-aacyq-cai",
+          "name": "Canister #2",
+          "role": "canister"
+        },
+        {
+          "id": "ryjl3-tyaaa-aaaaa-aaaba-cai",
+          "name": "Canister #3",
+          "role": "canister"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "zkpoker",
+      "name": "zkPoker",
+      "tagline": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+      "description": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+      "category": "defi",
+      "website": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
+      "onchainUrl": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752062558429106113.png",
+      "canisters": [
+        {
+          "id": "k7gyw-4iaaa-aaaar-bhzhq-cai",
+          "name": "zkPoker Canister",
+          "role": "primary"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T00:00:00Z"
     }
   ]
 }

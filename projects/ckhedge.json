@@ -1,0 +1,26 @@
+{
+  "id": "ckhedge",
+  "name": "ckHEDGE",
+  "tagline": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing cryp...",
+  "description": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing crypto volatility.",
+  "category": "defi",
+  "website": "https://ckhedge.finance/",
+  "onchainUrl": "https://zmgig-haaaa-aaaar-ayd6a-cai.icp0.io",
+  "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/452.jpeg",
+  "canisters": [
+    {
+      "id": "zmgig-haaaa-aaaar-ayd6a-cai",
+      "name": "ckHEDGE Canister",
+      "role": "primary"
+    },
+    {
+      "id": "yj43m-piaaa-aaaar-ayija-cai",
+      "name": "Canister #2",
+      "role": "canister"
+    }
+  ],
+  "status": "active",
+  "featured": false,
+  "verified": false,
+  "createdAt": "2026-12-04T00:00:00Z"
+}
