@@ -12,7 +12,8 @@
         "vrtdr-dyaaa-aaaar-a2exq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "citadelicp",
@@ -25,7 +26,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "cygnus",
@@ -38,7 +40,8 @@
         "topge-siaaa-aaaai-qns6a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dappjak-labs",
@@ -51,7 +54,8 @@
         "5ys3x-aqaaa-aaaam-adevq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "elna-ai",
@@ -65,7 +69,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "geekfactory",
@@ -78,7 +83,8 @@
         "nc5pq-taaaa-aaaar-a4d7a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icexplorer",
@@ -94,7 +100,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icos",
@@ -107,7 +114,8 @@
         "viuwh-5iaaa-aaaag-abuta-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icp-community-conference",
@@ -122,7 +130,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icp-tokens",
@@ -135,7 +144,8 @@
         "5bgep-3aaaa-aaaar-a3toq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "kinic",
@@ -149,7 +159,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "nfid-wallet",
@@ -165,7 +176,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "querio",
@@ -179,7 +191,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "toniqlabs",
@@ -192,7 +205,8 @@
         "igpeu-waaaa-aaaad-qaava-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "toolkit",
@@ -206,7 +220,8 @@
         "tjknq-jqaaa-aaaaf-abekq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

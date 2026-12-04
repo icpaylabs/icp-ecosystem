@@ -20,7 +20,8 @@
         "storage",
         "cron"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     }
   ]
 }

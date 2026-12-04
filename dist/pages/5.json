@@ -14,7 +14,8 @@
         "jv7ya-gqaaa-aaaaf-ahdoq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "menese-protocol",
@@ -27,7 +28,8 @@
         "cqby3-2qaaa-aaaad-aczdq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "nauts-world",
@@ -40,7 +42,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "neutrinite",
@@ -54,7 +57,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "neutronstardao",
@@ -68,7 +72,8 @@
         "3iq22-xyaaa-aaaar-amjrq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "nfid-wallet",
@@ -84,7 +89,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "nftgeek",
@@ -97,7 +103,8 @@
         "t5t44-naaaa-aaaah-qcutq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "onicai",
@@ -112,7 +119,8 @@
         "bp6pm-yiaaa-aaaaq-aafba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "outpost",
@@ -125,7 +133,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "personal-dao",
@@ -139,7 +148,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "querio",
@@ -153,7 +163,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "rubaru",
@@ -166,7 +177,8 @@
         "fkrpv-mqaaa-aaaar-ahyra-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

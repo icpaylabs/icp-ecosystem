@@ -17,7 +17,8 @@
         "sns",
         "dao"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     },
     {
       "id": "8-years-gang",
@@ -30,7 +31,8 @@
         "4xvtj-3aaaa-aaaaf-asq4a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dscvr",
@@ -47,7 +49,8 @@
         "communities",
         "web3"
       ],
-      "featured": false
+      "featured": false,
+      "verified": true
     },
     {
       "id": "icx",
@@ -61,7 +64,8 @@
         "rffwt-piaaa-aaaaq-aabqq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "seachan",
@@ -74,7 +78,8 @@
         "th2xf-nyaaa-aaaap-qaitq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "signals",
@@ -87,7 +92,8 @@
         "2fydv-iqaaa-aaaak-qap6q-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "taggr",
@@ -104,7 +110,8 @@
         "dao",
         "on-chain"
       ],
-      "featured": false
+      "featured": false,
+      "verified": true
     },
     {
       "id": "y-ral",
@@ -119,7 +126,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

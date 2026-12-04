@@ -12,7 +12,8 @@
         "u52bf-3qaaa-aaaal-qb5wq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "gold-dao",
@@ -27,7 +28,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icvc",
@@ -41,7 +43,8 @@
         "bpvuy-oaaaa-aaaar-biq2a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "neutronstardao",
@@ -55,7 +58,8 @@
         "3iq22-xyaaa-aaaar-amjrq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "personal-dao",
@@ -69,7 +73,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "rubaru",
@@ -82,7 +87,8 @@
         "fkrpv-mqaaa-aaaar-ahyra-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

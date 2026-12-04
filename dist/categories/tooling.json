@@ -13,7 +13,8 @@
         "udkjh-5iaaa-aaaag-qa3nq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "docutrack",
@@ -26,7 +27,8 @@
         "wavpu-oiaaa-aaaam-aabuq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "konect-dao",
@@ -39,7 +41,8 @@
         "qmtwu-wqaaa-aaaan-qlrya-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "lift-cash",
@@ -53,7 +56,8 @@
         "jv7ya-gqaaa-aaaaf-ahdoq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "nftgeek",
@@ -66,7 +70,8 @@
         "t5t44-naaaa-aaaah-qcutq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "trax",
@@ -81,7 +86,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "wasp",
@@ -94,7 +100,8 @@
         "uiukd-xyaaa-aaaad-qhonq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

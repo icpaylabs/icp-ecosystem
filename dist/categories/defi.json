@@ -17,7 +17,8 @@
         "swap",
         "icrc"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     },
     {
       "id": "tendy",
@@ -32,7 +33,8 @@
         "iozql-7iaaa-aaaah-advvq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "chainkeyx",
@@ -46,7 +48,8 @@
         "vzhuv-eyaaa-aaaar-a2pha-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "ckhedge",
@@ -60,7 +63,8 @@
         "yj43m-piaaa-aaaar-ayija-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dead-roulette",
@@ -73,7 +77,8 @@
         "fsd5n-pyaaa-aaaap-qtkna-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dvinity-lotterty",
@@ -86,7 +91,8 @@
         "4zmwe-paaaa-aaaam-qdwxa-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "fomowell",
@@ -102,7 +108,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "icpex",
@@ -118,7 +125,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "iusd",
@@ -131,7 +139,8 @@
         "mk2a2-miaaa-aaaak-aavra-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "kongswap",
@@ -147,7 +156,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "menese-protocol",
@@ -160,7 +170,8 @@
         "cqby3-2qaaa-aaaad-aczdq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "neutrinite",
@@ -174,7 +185,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "sneed",
@@ -189,7 +201,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "sonic",
@@ -203,7 +216,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "sss",
@@ -218,7 +232,8 @@
         "32y5t-7yaaa-aaaac-bbcma-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "stakegeek",
@@ -231,7 +246,8 @@
         "nc5pq-taaaa-aaaar-a4d7a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "tacodao",
@@ -247,7 +263,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "waterneuron",
@@ -262,7 +279,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "windoge98",
@@ -278,7 +296,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "zkpoker",
@@ -291,7 +310,8 @@
         "k7gyw-4iaaa-aaaar-bhzhq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

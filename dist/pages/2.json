@@ -13,7 +13,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "ckhedge",
@@ -27,7 +28,8 @@
         "yj43m-piaaa-aaaar-ayija-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "cosmo-gem",
@@ -43,7 +45,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "crpytotext",
@@ -56,7 +59,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "cthulhu-icp",
@@ -69,7 +73,8 @@
         "tznuc-liaaa-aaaag-aa2sq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "cygnus",
@@ -82,7 +87,8 @@
         "topge-siaaa-aaaai-qns6a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dappjak-labs",
@@ -95,7 +101,8 @@
         "5ys3x-aqaaa-aaaam-adevq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dead-roulette",
@@ -108,7 +115,8 @@
         "fsd5n-pyaaa-aaaap-qtkna-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dfooty",
@@ -121,7 +129,8 @@
         "h5aet-waaaa-aaaab-qaamq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "docutrack",
@@ -134,7 +143,8 @@
         "wavpu-oiaaa-aaaam-aabuq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dragginz",
@@ -151,7 +161,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "dscvr",
@@ -168,7 +179,8 @@
         "communities",
         "web3"
       ],
-      "featured": false
+      "featured": false,
+      "verified": true
     }
   ]
 }

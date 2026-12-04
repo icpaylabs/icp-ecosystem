@@ -21,7 +21,8 @@
         "storage",
         "cron"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     },
     {
       "id": "icpswap",
@@ -39,7 +40,8 @@
         "swap",
         "icrc"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     },
     {
       "id": "openchat",
@@ -57,7 +59,8 @@
         "sns",
         "dao"
       ],
-      "featured": true
+      "featured": true,
+      "verified": true
     },
     {
       "id": "tendy",
@@ -72,7 +75,8 @@
         "iozql-7iaaa-aaaah-advvq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "221bravo-app",
@@ -85,7 +89,8 @@
         "vrtdr-dyaaa-aaaar-a2exq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "8-years-gang",
@@ -98,7 +103,8 @@
         "4xvtj-3aaaa-aaaaf-asq4a-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "aaaaa-aa",
@@ -113,7 +119,8 @@
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "amirof-arof",
@@ -126,7 +133,8 @@
         "lrd4y-3yaaa-aaaag-qanrq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "babble",
@@ -140,7 +148,8 @@
         "udkjh-5iaaa-aaaag-qa3nq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "boom-dao",
@@ -153,7 +162,8 @@
         "u52bf-3qaaa-aaaal-qb5wq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "boxy-dude",
@@ -166,7 +176,8 @@
         "cgnqv-iaaaa-aaaap-qb5uq-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     },
     {
       "id": "chainkeyx",
@@ -180,7 +191,8 @@
         "vzhuv-eyaaa-aaaar-a2pha-cai"
       ],
       "tags": [],
-      "featured": false
+      "featured": false,
+      "verified": false
     }
   ]
 }

@@ -19,6 +19,19 @@ const projects = fs
     return a.name.localeCompare(b.name)
   })
 
+const isCompleteVerified = (p) =>
+  Boolean(
+    p.verified ||
+      (p.website &&
+        p.website !== p.onchainUrl &&
+        p.onchainUrl &&
+        p.logo &&
+        p.description &&
+        p.canisters?.length > 0 &&
+        p.socials &&
+        Object.values(p.socials).some(Boolean))
+  )
+
 const toSummary = (p) => ({
   id: p.id,
   name: p.name,
@@ -29,6 +42,7 @@ const toSummary = (p) => ({
   canisterIds: (p.canisters || []).map((c) => c.id),
   tags: p.tags || [],
   featured: Boolean(p.featured),
+  verified: isCompleteVerified(p),
 })
 
 const summaries = projects.map(toSummary)
