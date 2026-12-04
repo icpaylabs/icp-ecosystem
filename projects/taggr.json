@@ -6,9 +6,18 @@
   "category": "social",
   "tags": ["social", "dao", "on-chain"],
   "website": "https://taggr.network",
+  "onchainUrl": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.icp0.io",
+  "logo": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.raw.icp0.io/favicon.ico",
   "socials": {
     "github": "https://github.com/TaggrNetwork/taggr"
   },
+  "canisters": [
+    {
+      "id": "6qfxa-ryaaa-aaaai-qbhsq-cai",
+      "name": "Taggr Main Canister",
+      "role": "fullstack"
+    }
+  ],
   "status": "active",
   "featured": false,
   "verified": true,

@@ -8,6 +8,7 @@ const projectsDir = path.join(root, "projects")
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const TAG_RE = /^[a-z0-9-]+$/
 const CANISTER_RE = /^[a-z0-9]{5}(?:-[a-z0-9]{5}){3}-cai$/
+const ONCHAIN_URL_RE = /^https:\/\/[a-z0-9]{5}(?:-[a-z0-9]{5}){3}-cai\.(?:icp0\.io|ic0\.app|raw\.icp0\.io|raw\.ic0\.app|icp\.xyz)(?:\/.*)?$/
 const VALID_STATUSES = new Set(["active", "beta", "archived"])
 const SOCIAL_KEYS = ["x", "github", "discord", "telegram", "docs"]
 
@@ -73,8 +74,13 @@ for (const file of files) {
   if (!isHttpsUrl(data.website)) {
     errors.push(`${file}: website must be a valid https:// URL`)
   }
-  if (data.logo !== undefined && data.logo !== null && !isHttpsUrl(data.logo)) {
-    errors.push(`${file}: logo must be null or a valid https:// URL`)
+  if (typeof data.onchainUrl !== "string" || !ONCHAIN_URL_RE.test(data.onchainUrl)) {
+    errors.push(
+      `${file}: onchainUrl is required and must use an IC canister gateway (.icp0.io, .ic0.app, .raw.icp0.io, .raw.ic0.app, or .icp.xyz)`
+    )
+  }
+  if (!isHttpsUrl(data.logo)) {
+    errors.push(`${file}: logo is required and must be a valid https:// URL`)
   }
   if (!VALID_STATUSES.has(data.status)) {
     errors.push(`${file}: status must be active | beta | archived`)
@@ -100,20 +106,18 @@ for (const file of files) {
     }
   }
 
-  if (data.canisters !== undefined) {
-    if (!Array.isArray(data.canisters) || data.canisters.length > 20) {
-      errors.push(`${file}: canisters must be an array of <= 20 entries`)
-    } else {
-      for (const c of data.canisters) {
-        if (!c || typeof c.id !== "string" || !CANISTER_RE.test(c.id)) {
-          errors.push(`${file}: invalid canister id "${c?.id}"`)
-        }
-        if (!c || typeof c.name !== "string" || c.name.trim().length === 0) {
-          errors.push(`${file}: canister entry missing name`)
-        }
-        if (!c || typeof c.role !== "string" || c.role.trim().length === 0) {
-          errors.push(`${file}: canister entry missing role`)
-        }
+  if (!Array.isArray(data.canisters) || data.canisters.length < 1 || data.canisters.length > 20) {
+    errors.push(`${file}: canisters is required and must contain 1..20 entries`)
+  } else {
+    for (const c of data.canisters) {
+      if (!c || typeof c.id !== "string" || !CANISTER_RE.test(c.id)) {
+        errors.push(`${file}: invalid canister id "${c?.id}"`)
+      }
+      if (!c || typeof c.name !== "string" || c.name.trim().length === 0) {
+        errors.push(`${file}: canister entry missing name`)
+      }
+      if (!c || typeof c.role !== "string" || c.role.trim().length === 0) {
+        errors.push(`${file}: canister entry missing role`)
       }
     }
   }

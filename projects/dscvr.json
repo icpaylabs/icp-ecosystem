@@ -6,6 +6,15 @@
   "category": "social",
   "tags": ["social", "communities", "web3"],
   "website": "https://dscvr.one",
+  "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.icp0.io",
+  "logo": "https://dscvr.one/favicon.ico",
+  "canisters": [
+    {
+      "id": "h5aet-waaaa-aaaab-qaamq-cai",
+      "name": "DSCVR Asset Canister",
+      "role": "frontend"
+    }
+  ],
   "status": "active",
   "featured": false,
   "verified": true,

@@ -10,6 +10,9 @@
     "description",
     "category",
     "website",
+    "onchainUrl",
+    "logo",
+    "canisters",
     "status"
   ],
   "properties": {
@@ -62,8 +65,12 @@
       "type": "string",
       "pattern": "^https://.+"
     },
+    "onchainUrl": {
+      "type": "string",
+      "pattern": "^https://[a-z0-9]{5}(?:-[a-z0-9]{5}){3}-cai\\.(?:icp0\\.io|ic0\\.app|raw\\.icp0\\.io|raw\\.ic0\\.app|icp\\.xyz)(?:/.*)?$"
+    },
     "logo": {
-      "type": ["string", "null"],
+      "type": "string",
       "pattern": "^https://.+"
     },
     "socials": {
@@ -79,6 +86,7 @@
     },
     "canisters": {
       "type": "array",
+      "minItems": 1,
       "maxItems": 20,
       "items": {
         "type": "object",

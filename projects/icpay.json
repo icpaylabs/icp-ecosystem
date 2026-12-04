@@ -6,6 +6,7 @@
   "category": "payments",
   "tags": ["payments", "wallet", "icrc", "storage", "cron"],
   "website": "https://icpay.app",
+  "onchainUrl": "https://63dke-waaaa-aaaan-q6mvq-cai.icp0.io",
   "logo": "https://icpay.app/images/logo/logo-72.webp",
   "socials": {
     "x": "https://x.com/icpayapp",

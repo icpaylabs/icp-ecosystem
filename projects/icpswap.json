@@ -6,9 +6,18 @@
   "category": "defi",
   "tags": ["defi", "dex", "swap", "icrc"],
   "website": "https://icpswap.com",
+  "onchainUrl": "https://nccrc-uqaaa-aaaak-akqxa-cai.icp0.io",
+  "logo": "https://icpswap.com/favicon.ico",
   "socials": {
     "github": "https://github.com/ICPSwap-Labs"
   },
+  "canisters": [
+    {
+      "id": "nccrc-uqaaa-aaaak-akqxa-cai",
+      "name": "ICPSwap Frontend",
+      "role": "frontend"
+    }
+  ],
   "status": "active",
   "featured": true,
   "verified": true,

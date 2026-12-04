@@ -6,9 +6,18 @@
   "category": "social",
   "tags": ["social", "messaging", "sns", "dao"],
   "website": "https://oc.app",
+  "onchainUrl": "https://6hsbt-vqaaa-aaaaf-aaafq-cai.icp0.io",
+  "logo": "https://oc.app/favicon.ico",
   "socials": {
     "github": "https://github.com/open-chat-labs/open-chat"
   },
+  "canisters": [
+    {
+      "id": "6hsbt-vqaaa-aaaaf-aaafq-cai",
+      "name": "OpenChat Frontend",
+      "role": "frontend"
+    }
+  ],
   "status": "active",
   "featured": true,
   "verified": true,

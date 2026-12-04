@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:03:42.705Z",
+  "generatedAt": "2026-12-04T10:05:16.933Z",
   "stats": {
-    "totalProjects": 7,
+    "totalProjects": 5,
     "featuredProjects": 3,
-    "totalCanisters": 3,
+    "totalCanisters": 7,
     "categoryCounts": {
       "payments": 1,
-      "defi": 2,
+      "defi": 1,
       "infrastructure": 0,
       "social": 3,
       "nft": 0,
-      "ai": 1,
+      "ai": 0,
       "tooling": 0,
       "wallets": 0,
       "gaming": 0,
@@ -85,6 +85,7 @@
         "cron"
       ],
       "website": "https://icpay.app",
+      "onchainUrl": "https://63dke-waaaa-aaaan-q6mvq-cai.icp0.io",
       "logo": "https://icpay.app/images/logo/logo-72.webp",
       "socials": {
         "x": "https://x.com/icpayapp",
@@ -126,9 +127,18 @@
         "icrc"
       ],
       "website": "https://icpswap.com",
+      "onchainUrl": "https://nccrc-uqaaa-aaaak-akqxa-cai.icp0.io",
+      "logo": "https://icpswap.com/favicon.ico",
       "socials": {
         "github": "https://github.com/ICPSwap-Labs"
       },
+      "canisters": [
+        {
+          "id": "nccrc-uqaaa-aaaak-akqxa-cai",
+          "name": "ICPSwap Frontend",
+          "role": "frontend"
+        }
+      ],
       "status": "active",
       "featured": true,
       "verified": true,
@@ -147,9 +157,18 @@
         "dao"
       ],
       "website": "https://oc.app",
+      "onchainUrl": "https://6hsbt-vqaaa-aaaaf-aaafq-cai.icp0.io",
+      "logo": "https://oc.app/favicon.ico",
       "socials": {
         "github": "https://github.com/open-chat-labs/open-chat"
       },
+      "canisters": [
+        {
+          "id": "6hsbt-vqaaa-aaaaf-aaafq-cai",
+          "name": "OpenChat Frontend",
+          "role": "frontend"
+        }
+      ],
       "status": "active",
       "featured": true,
       "verified": true,
@@ -167,41 +186,15 @@
         "web3"
       ],
       "website": "https://dscvr.one",
-      "status": "active",
-      "featured": false,
-      "verified": true,
-      "createdAt": "2026-01-01T00:00:00Z"
-    },
-    {
-      "id": "kinic",
-      "name": "Kinic",
-      "tagline": "Decentralized AI vector search and verifiable web3 search engine on ICP",
-      "description": "Kinic builds decentralized vector databases and AI-powered search infrastructure running inside Internet Computer canisters.",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "search",
-        "vector-db",
-        "sns"
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.icp0.io",
+      "logo": "https://dscvr.one/favicon.ico",
+      "canisters": [
+        {
+          "id": "h5aet-waaaa-aaaab-qaamq-cai",
+          "name": "DSCVR Asset Canister",
+          "role": "frontend"
+        }
       ],
-      "website": "https://kinic.io",
-      "status": "active",
-      "featured": false,
-      "verified": true,
-      "createdAt": "2026-01-01T00:00:00Z"
-    },
-    {
-      "id": "sonic",
-      "name": "Sonic",
-      "tagline": "AMM decentralized exchange and liquidity protocol built natively on ICP",
-      "description": "Sonic is a decentralized exchange and liquidity protocol on the Internet Computer offering permissionless token swaps and liquidity provision.",
-      "category": "defi",
-      "tags": [
-        "defi",
-        "dex",
-        "amm"
-      ],
-      "website": "https://app.sonic.ooo",
       "status": "active",
       "featured": false,
       "verified": true,
@@ -219,9 +212,18 @@
         "on-chain"
       ],
       "website": "https://taggr.network",
+      "onchainUrl": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.icp0.io",
+      "logo": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.raw.icp0.io/favicon.ico",
       "socials": {
         "github": "https://github.com/TaggrNetwork/taggr"
       },
+      "canisters": [
+        {
+          "id": "6qfxa-ryaaa-aaaai-qbhsq-cai",
+          "name": "Taggr Main Canister",
+          "role": "fullstack"
+        }
+      ],
       "status": "active",
       "featured": false,
       "verified": true,

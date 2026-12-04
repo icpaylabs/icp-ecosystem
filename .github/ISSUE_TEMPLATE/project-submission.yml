@@ -61,15 +61,26 @@ body:
     validations:
       required: true
   - type: input
+    id: onchain_url
+    attributes:
+      label: Canister On-Chain URL (.icp0.io, .ic0.app, .raw.icp0.io, .raw.ic0.app, .icp.xyz)
+      placeholder: https://63dke-waaaa-aaaan-q6mvq-cai.icp0.io
+    validations:
+      required: true
+  - type: input
     id: logo
     attributes:
       label: Logo URL (https://)
       placeholder: https://example.com/logo.png
+    validations:
+      required: true
   - type: textarea
     id: canisters
     attributes:
-      label: Canister IDs (one per line: canister-id | name | role)
+      label: Canister IDs (at least 1 required, one per line: canister-id | name | role)
       placeholder: 6vbhm-nqaaa-aaaan-q6muq-cai | Backend | backend
+    validations:
+      required: true
   - type: textarea
     id: socials
     attributes:
