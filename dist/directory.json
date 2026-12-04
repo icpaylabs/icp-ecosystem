@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:38:01.059Z",
+  "generatedAt": "2026-12-04T10:39:19.619Z",
   "stats": {
     "totalProjects": 77,
     "featuredProjects": 3,
@@ -87,6 +87,13 @@
       "website": "https://icpay.app",
       "onchainUrl": "https://63dke-waaaa-aaaan-q6mvq-cai.icp0.io",
       "logo": "https://icpay.app/images/logo/logo-72.webp",
+      "showcaseImages": [
+        "https://res.cloudinary.com/dn2ycbmrc/image/upload/v1793421231/icpayWallet_ovlwhv.webp",
+        "https://res.cloudinary.com/dn2ycbmrc/image/upload/v1793421230/icbucket_ojw8kl.webp",
+        "https://res.cloudinary.com/dn2ycbmrc/image/upload/v1793421777/icfalcon1_w3bepn.webp",
+        "https://res.cloudinary.com/dn2ycbmrc/image/upload/v1791780069/onchain_dfcbj6.png",
+        "https://res.cloudinary.com/dn2ycbmrc/image/upload/v1790573975/bb_dpkf0m.png"
+      ],
       "socials": {
         "x": "https://x.com/icpayapp",
         "github": "https://github.com/prasangapokharel/ICPay",
