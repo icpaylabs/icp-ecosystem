@@ -1,0 +1,13 @@
+{
+  "id": "sonic",
+  "name": "Sonic",
+  "tagline": "AMM decentralized exchange and liquidity protocol built natively on ICP",
+  "description": "Sonic is a decentralized exchange and liquidity protocol on the Internet Computer offering permissionless token swaps and liquidity provision.",
+  "category": "defi",
+  "tags": ["defi", "dex", "amm"],
+  "website": "https://app.sonic.ooo",
+  "status": "active",
+  "featured": false,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

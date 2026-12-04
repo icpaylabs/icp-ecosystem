@@ -1,0 +1,12 @@
+[
+  { "id": "payments", "label": "Payments", "description": "Wallets, payment links, and settlement rails on ICP" },
+  { "id": "defi", "label": "DeFi", "description": "DEXs, lending protocols, stablecoins, and liquidity hubs" },
+  { "id": "infrastructure", "label": "Infrastructure", "description": "Storage, compute, cron, oracles, and developer primitives" },
+  { "id": "social", "label": "Social", "description": "Decentralized messaging, feeds, and creator networks" },
+  { "id": "nft", "label": "NFTs", "description": "Marketplaces, minting engines, and digital collectibles" },
+  { "id": "ai", "label": "AI", "description": "On-chain inference, agents, and decentralized AI" },
+  { "id": "tooling", "label": "Tooling", "description": "SDKs, explorers, frameworks, and CLI utilities" },
+  { "id": "wallets", "label": "Wallets", "description": "Custodial and self-custodial identity & asset managers" },
+  { "id": "gaming", "label": "Gaming", "description": "Fully on-chain games and virtual worlds" },
+  { "id": "dao", "label": "DAO / SNS", "description": "Service Nervous System DAOs and governance tooling" }
+]

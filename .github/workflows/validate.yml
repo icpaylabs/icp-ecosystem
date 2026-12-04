@@ -1,0 +1,22 @@
+name: Validate Ecosystem Submissions
+
+on:
+  pull_request:
+    paths:
+      - "projects/**"
+      - "categories.json"
+      - "schema/**"
+      - "scripts/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate project schemas
+        run: node scripts/validate.mjs
+      - name: Dry-run directory bundle
+        run: node scripts/bundle.mjs

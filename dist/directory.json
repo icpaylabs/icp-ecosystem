@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-04T10:02:42.972Z",
+  "stats": {
+    "totalProjects": 7,
+    "featuredProjects": 3,
+    "totalCanisters": 3,
+    "categoryCounts": {
+      "payments": 1,
+      "defi": 2,
+      "infrastructure": 0,
+      "social": 3,
+      "nft": 0,
+      "ai": 1,
+      "tooling": 0,
+      "wallets": 0,
+      "gaming": 0,
+      "dao": 0
+    }
+  },
+  "categories": [
+    {
+      "id": "payments",
+      "label": "Payments",
+      "description": "Wallets, payment links, and settlement rails on ICP"
+    },
+    {
+      "id": "defi",
+      "label": "DeFi",
+      "description": "DEXs, lending protocols, stablecoins, and liquidity hubs"
+    },
+    {
+      "id": "infrastructure",
+      "label": "Infrastructure",
+      "description": "Storage, compute, cron, oracles, and developer primitives"
+    },
+    {
+      "id": "social",
+      "label": "Social",
+      "description": "Decentralized messaging, feeds, and creator networks"
+    },
+    {
+      "id": "nft",
+      "label": "NFTs",
+      "description": "Marketplaces, minting engines, and digital collectibles"
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "description": "On-chain inference, agents, and decentralized AI"
+    },
+    {
+      "id": "tooling",
+      "label": "Tooling",
+      "description": "SDKs, explorers, frameworks, and CLI utilities"
+    },
+    {
+      "id": "wallets",
+      "label": "Wallets",
+      "description": "Custodial and self-custodial identity & asset managers"
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "description": "Fully on-chain games and virtual worlds"
+    },
+    {
+      "id": "dao",
+      "label": "DAO / SNS",
+      "description": "Service Nervous System DAOs and governance tooling"
+    }
+  ],
+  "projects": [
+    {
+      "id": "icpay",
+      "name": "ICPay",
+      "tagline": "Custodial ICP wallet, username payments, icBucket storage, and icCron scheduling",
+      "description": "ICPay is a decentralized payment and financial infrastructure platform on the Internet Computer. Users send and receive ICP and ICRC-1 tokens using human-readable usernames, store files on-chain with icBucket, and automate canister calls and webhooks with icCron.",
+      "category": "payments",
+      "tags": [
+        "payments",
+        "wallet",
+        "icrc",
+        "storage",
+        "cron"
+      ],
+      "website": "https://icpay.app",
+      "logo": "https://icpay.app/images/logo/logo-72.webp",
+      "socials": {
+        "x": "https://x.com/icpayapp",
+        "github": "https://github.com/prasangapokharel/ICPay",
+        "docs": "https://icpay.app/bucket/docs"
+      },
+      "canisters": [
+        {
+          "id": "6vbhm-nqaaa-aaaan-q6muq-cai",
+          "name": "ICPay Custodial Backend",
+          "role": "backend"
+        },
+        {
+          "id": "fly6t-piaaa-aaaan-q6oga-cai",
+          "name": "icBucket Blob Store",
+          "role": "storage"
+        },
+        {
+          "id": "w2fxo-5qaaa-aaaan-q6zxq-cai",
+          "name": "icCron Scheduler",
+          "role": "automation"
+        }
+      ],
+      "status": "active",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "icpswap",
+      "name": "ICPSwap",
+      "tagline": "Full-stack decentralized exchange and DeFi hub on the Internet Computer",
+      "description": "ICPSwap provides AMM token swaps, concentrated liquidity pools, staking, and token launch infrastructure for ICP and ICRC-1/ICRC-2 ecosystem assets.",
+      "category": "defi",
+      "tags": [
+        "defi",
+        "dex",
+        "swap",
+        "icrc"
+      ],
+      "website": "https://icpswap.com",
+      "socials": {
+        "github": "https://github.com/ICPSwap-Labs"
+      },
+      "status": "active",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "openchat",
+      "name": "OpenChat",
+      "tagline": "Decentralized end-to-end on-chain messaging and community platform on ICP",
+      "description": "OpenChat is a fully on-chain messaging application governed by an SNS DAO on the Internet Computer, supporting direct messages, group channels, voice calls, and native ICP/ICRC token transfers.",
+      "category": "social",
+      "tags": [
+        "social",
+        "messaging",
+        "sns",
+        "dao"
+      ],
+      "website": "https://oc.app",
+      "socials": {
+        "github": "https://github.com/open-chat-labs/open-chat"
+      },
+      "status": "active",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "dscvr",
+      "name": "DSCVR",
+      "tagline": "Web3 social content platform with communities, feeds, and creator rewards",
+      "description": "DSCVR is a decentralized social content platform born on the Internet Computer featuring token-gated portals, creator tipping, and NFT integrations.",
+      "category": "social",
+      "tags": [
+        "social",
+        "communities",
+        "web3"
+      ],
+      "website": "https://dscvr.one",
+      "status": "active",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "kinic",
+      "name": "Kinic",
+      "tagline": "Decentralized AI vector search and verifiable web3 search engine on ICP",
+      "description": "Kinic builds decentralized vector databases and AI-powered search infrastructure running inside Internet Computer canisters.",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "search",
+        "vector-db",
+        "sns"
+      ],
+      "website": "https://kinic.io",
+      "status": "active",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic",
+      "tagline": "AMM decentralized exchange and liquidity protocol built natively on ICP",
+      "description": "Sonic is a decentralized exchange and liquidity protocol on the Internet Computer offering permissionless token swaps and liquidity provision.",
+      "category": "defi",
+      "tags": [
+        "defi",
+        "dex",
+        "amm"
+      ],
+      "website": "https://app.sonic.ooo",
+      "status": "active",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "taggr",
+      "name": "Taggr",
+      "tagline": "Autonomous, DAO-governed microblogging network running 100% on-chain",
+      "description": "Taggr is a fully decentralized social network hosted on Internet Computer canisters with community governance and token-backed moderation.",
+      "category": "social",
+      "tags": [
+        "social",
+        "dao",
+        "on-chain"
+      ],
+      "website": "https://taggr.network",
+      "socials": {
+        "github": "https://github.com/TaggrNetwork/taggr"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-01-01T00:00:00Z"
+    }
+  ]
+}

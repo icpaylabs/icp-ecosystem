@@ -1,0 +1,16 @@
+{
+  "id": "taggr",
+  "name": "Taggr",
+  "tagline": "Autonomous, DAO-governed microblogging network running 100% on-chain",
+  "description": "Taggr is a fully decentralized social network hosted on Internet Computer canisters with community governance and token-backed moderation.",
+  "category": "social",
+  "tags": ["social", "dao", "on-chain"],
+  "website": "https://taggr.network",
+  "socials": {
+    "github": "https://github.com/TaggrNetwork/taggr"
+  },
+  "status": "active",
+  "featured": false,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

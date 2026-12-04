@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ICP Ecosystem Project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "tagline",
+    "description",
+    "category",
+    "website",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "tagline": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 140
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 2000
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "payments",
+        "defi",
+        "infrastructure",
+        "social",
+        "nft",
+        "ai",
+        "tooling",
+        "wallets",
+        "gaming",
+        "dao"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$",
+        "maxLength": 32
+      }
+    },
+    "website": {
+      "type": "string",
+      "pattern": "^https://.+"
+    },
+    "logo": {
+      "type": ["string", "null"],
+      "pattern": "^https://.+"
+    },
+    "socials": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "x": { "type": ["string", "null"], "pattern": "^https://.+" },
+        "github": { "type": ["string", "null"], "pattern": "^https://.+" },
+        "discord": { "type": ["string", "null"], "pattern": "^https://.+" },
+        "telegram": { "type": ["string", "null"], "pattern": "^https://.+" },
+        "docs": { "type": ["string", "null"], "pattern": "^https://.+" }
+      }
+    },
+    "canisters": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "role"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]{5}(?:-[a-z0-9]{5}){3}-cai$"
+          },
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "role": { "type": "string", "minLength": 1, "maxLength": 40 }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "beta", "archived"]
+    },
+    "featured": { "type": "boolean" },
+    "verified": { "type": "boolean" },
+    "createdAt": { "type": "string" }
+  }
+}

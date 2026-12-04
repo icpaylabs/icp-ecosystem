@@ -1,0 +1,16 @@
+{
+  "id": "icpswap",
+  "name": "ICPSwap",
+  "tagline": "Full-stack decentralized exchange and DeFi hub on the Internet Computer",
+  "description": "ICPSwap provides AMM token swaps, concentrated liquidity pools, staking, and token launch infrastructure for ICP and ICRC-1/ICRC-2 ecosystem assets.",
+  "category": "defi",
+  "tags": ["defi", "dex", "swap", "icrc"],
+  "website": "https://icpswap.com",
+  "socials": {
+    "github": "https://github.com/ICPSwap-Labs"
+  },
+  "status": "active",
+  "featured": true,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

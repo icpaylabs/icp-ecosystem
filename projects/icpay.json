@@ -1,0 +1,36 @@
+{
+  "id": "icpay",
+  "name": "ICPay",
+  "tagline": "Custodial ICP wallet, username payments, icBucket storage, and icCron scheduling",
+  "description": "ICPay is a decentralized payment and financial infrastructure platform on the Internet Computer. Users send and receive ICP and ICRC-1 tokens using human-readable usernames, store files on-chain with icBucket, and automate canister calls and webhooks with icCron.",
+  "category": "payments",
+  "tags": ["payments", "wallet", "icrc", "storage", "cron"],
+  "website": "https://icpay.app",
+  "logo": "https://icpay.app/images/logo/logo-72.webp",
+  "socials": {
+    "x": "https://x.com/icpayapp",
+    "github": "https://github.com/prasangapokharel/ICPay",
+    "docs": "https://icpay.app/bucket/docs"
+  },
+  "canisters": [
+    {
+      "id": "6vbhm-nqaaa-aaaan-q6muq-cai",
+      "name": "ICPay Custodial Backend",
+      "role": "backend"
+    },
+    {
+      "id": "fly6t-piaaa-aaaan-q6oga-cai",
+      "name": "icBucket Blob Store",
+      "role": "storage"
+    },
+    {
+      "id": "w2fxo-5qaaa-aaaan-q6zxq-cai",
+      "name": "icCron Scheduler",
+      "role": "automation"
+    }
+  ],
+  "status": "active",
+  "featured": true,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

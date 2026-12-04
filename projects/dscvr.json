@@ -1,0 +1,13 @@
+{
+  "id": "dscvr",
+  "name": "DSCVR",
+  "tagline": "Web3 social content platform with communities, feeds, and creator rewards",
+  "description": "DSCVR is a decentralized social content platform born on the Internet Computer featuring token-gated portals, creator tipping, and NFT integrations.",
+  "category": "social",
+  "tags": ["social", "communities", "web3"],
+  "website": "https://dscvr.one",
+  "status": "active",
+  "featured": false,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

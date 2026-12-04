@@ -1,0 +1,16 @@
+{
+  "id": "openchat",
+  "name": "OpenChat",
+  "tagline": "Decentralized end-to-end on-chain messaging and community platform on ICP",
+  "description": "OpenChat is a fully on-chain messaging application governed by an SNS DAO on the Internet Computer, supporting direct messages, group channels, voice calls, and native ICP/ICRC token transfers.",
+  "category": "social",
+  "tags": ["social", "messaging", "sns", "dao"],
+  "website": "https://oc.app",
+  "socials": {
+    "github": "https://github.com/open-chat-labs/open-chat"
+  },
+  "status": "active",
+  "featured": true,
+  "verified": true,
+  "createdAt": "2026-01-01T00:00:00Z"
+}

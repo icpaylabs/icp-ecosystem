@@ -1,0 +1,79 @@
+name: Submit ICP Project
+description: Submit your Internet Computer dApp or platform to the ICPay Ecosystem Directory
+title: "[Project]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit your project to be listed in the **ICP Ecosystem Directory** on ICPay.
+        Prefer a PR? Add `projects/<your-id>.json` directly (see `CONTRIBUTING.md`).
+  - type: input
+    id: project_id
+    attributes:
+      label: Project ID (kebab-case slug)
+      placeholder: e.g. openchat
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Project Name
+      placeholder: e.g. OpenChat
+    validations:
+      required: true
+  - type: input
+    id: tagline
+    attributes:
+      label: Tagline (max 140 chars)
+      placeholder: Short one-line summary of your project
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: What does your platform do on the Internet Computer?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - payments
+        - defi
+        - infrastructure
+        - social
+        - nft
+        - ai
+        - tooling
+        - wallets
+        - gaming
+        - dao
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website (https://)
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: logo
+    attributes:
+      label: Logo URL (https://)
+      placeholder: https://example.com/logo.png
+  - type: textarea
+    id: canisters
+    attributes:
+      label: Canister IDs (one per line: canister-id | name | role)
+      placeholder: 6vbhm-nqaaa-aaaan-q6muq-cai | Backend | backend
+  - type: textarea
+    id: socials
+    attributes:
+      label: Social Links (X, GitHub, Discord, Telegram, Docs)
+      placeholder: |
+        github: https://github.com/...
+        x: https://x.com/...
