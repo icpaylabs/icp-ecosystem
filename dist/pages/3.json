@@ -7,6 +7,8 @@
       "name": "Dvinity Lotterty",
       "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
       "category": "defi",
+      "website": "https://dvinity.eu/",
+      "onchainUrl": "https://4zmwe-paaaa-aaaam-qdwxa-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -21,6 +23,8 @@
       "name": "ELNA AI",
       "tagline": "ELNA is a community-driven decentralised AI agent creation platform that bridges the gap between the development, creation and monetisati...",
       "category": "infrastructure",
+      "website": "https://dapp.elna.ai/",
+      "onchainUrl": "https://gemj7-oyaaa-aaaaq-aacnq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751830857454430752.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -36,6 +40,8 @@
       "name": "Fomowell",
       "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
       "category": "defi",
+      "website": "https://btc.fomowell.com/",
+      "onchainUrl": "https://2k4tv-cyaaa-aaaar-bd6ca-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -53,6 +59,8 @@
       "name": "Galactic Guardians",
       "tagline": "2400 Galactic Guardians protecting the universe and Internet Computer.",
       "category": "nft",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1507537703335829514/-E7I6t67_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -67,6 +75,8 @@
       "name": "GeekFactory",
       "tagline": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
       "category": "infrastructure",
+      "website": "https://geekfactory.app/",
+      "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751895272371763701.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -81,6 +91,8 @@
       "name": "GNight Punks",
       "tagline": "Multi-Chain Web3 Community featuring Clean night mode 'pixel punks' with grey skin-tones and vibrant night light colors 🚀🌕🎶",
       "category": "nft",
+      "website": "https://gnightpunks.com/",
+      "onchainUrl": "https://oo3y5-mqaaa-aaaar-atutq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/21.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -96,6 +108,8 @@
       "name": "Gold DAO",
       "tagline": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the worl...",
       "category": "dao",
+      "website": "https://www.gold-dao.org/",
+      "onchainUrl": "https://tw2vt-hqaaa-aaaaq-aab6a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/438.jpeg",
       "canisterCount": 3,
       "canisterIds": [
@@ -112,6 +126,8 @@
       "name": "IC Dream whale",
       "tagline": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
       "category": "nft",
+      "website": "https://t.co/ZXYq2ac5yg",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1547048331398238208/hPFj5MI5_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -126,6 +142,8 @@
       "name": "IC Genesis | Saorsa Labs",
       "tagline": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the...",
       "category": "nft",
+      "website": "https://x3ruu-5iaaa-aaaad-qby4a-cai.ic.fleek.co/ICG_Prelaunch2.html#",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1514499687050629120/G56VwOGT_400x400.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -141,6 +159,8 @@
       "name": "IC Ghost",
       "tagline": "GHOST is the first meme coin on ICP.",
       "category": "nft",
+      "website": "https://icghost.org/",
+      "onchainUrl": "https://fjbi2-fyaaa-aaaan-qanjq-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1742949444352647169/3DhaGY18_400x400.jpg",
       "canisterCount": 3,
       "canisterIds": [
@@ -157,6 +177,8 @@
       "name": "ICExplorer",
       "tagline": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockch...",
       "category": "infrastructure",
+      "website": "https://www.icexplorer.io/",
+      "onchainUrl": "https://m7w7t-haaaa-aaaac-ahdpa-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752057032039634091.jpeg",
       "canisterCount": 4,
       "canisterIds": [
@@ -174,6 +196,8 @@
       "name": "icOS",
       "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
       "category": "infrastructure",
+      "website": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io/",
+      "onchainUrl": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
       "canisterCount": 1,
       "canisterIds": [

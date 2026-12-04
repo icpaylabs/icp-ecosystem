@@ -6,6 +6,8 @@
       "name": "OpenChat",
       "tagline": "Decentralized end-to-end on-chain messaging and community platform on ICP",
       "category": "social",
+      "website": "https://oc.app",
+      "onchainUrl": "https://6hsbt-vqaaa-aaaaf-aaafq-cai.icp0.io",
       "logo": "https://icptokens.net/storage/8cBZ6xVhdF4BhlhHJMhQAedonKHV9KmRcCAs8vLG.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -25,6 +27,8 @@
       "name": "8 Years Gang",
       "tagline": "Community NFT for 8-year Neuron owners. We are the guardians of the world's largest DAO, the Network Nervous System (NNS) of Internet Com...",
       "category": "social",
+      "website": "https://4xvtj-3aaaa-aaaaf-asq4a-cai.icp0.io",
+      "onchainUrl": "https://4xvtj-3aaaa-aaaaf-asq4a-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1632037042384252928/h_K7xpCp_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -39,6 +43,8 @@
       "name": "DSCVR",
       "tagline": "Web3 social content platform with communities, feeds, and creator rewards",
       "category": "social",
+      "website": "https://dscvr.one",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.icp0.io",
       "logo": "https://dscvr.one/favicon.ico",
       "canisterCount": 1,
       "canisterIds": [
@@ -57,6 +63,8 @@
       "name": "ICX",
       "tagline": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
       "category": "social",
+      "website": "https://icx.one/",
+      "onchainUrl": "https://u67kc-jyaaa-aaaaq-aabpq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717542106861048703.png",
       "canisterCount": 2,
       "canisterIds": [
@@ -72,6 +80,8 @@
       "name": "Seachan",
       "tagline": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech orien...",
       "category": "social",
+      "website": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app/",
+      "onchainUrl": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/153.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -86,6 +96,8 @@
       "name": "Signals",
       "tagline": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The mo...",
       "category": "social",
+      "website": "https://signalsicp.com/",
+      "onchainUrl": "https://2fydv-iqaaa-aaaak-qap6q-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/124.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -100,6 +112,8 @@
       "name": "Taggr",
       "tagline": "Autonomous, DAO-governed microblogging network running 100% on-chain",
       "category": "social",
+      "website": "https://taggr.network",
+      "onchainUrl": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.icp0.io",
       "logo": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.raw.icp0.io/favicon.ico",
       "canisterCount": 1,
       "canisterIds": [
@@ -118,6 +132,8 @@
       "name": "Y-ral",
       "tagline": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
       "category": "social",
+      "website": "https://yral.com/",
+      "onchainUrl": "https://67bll-riaaa-aaaaq-aaauq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/138.jpeg",
       "canisterCount": 3,
       "canisterIds": [

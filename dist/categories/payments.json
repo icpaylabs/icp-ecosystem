@@ -6,6 +6,8 @@
       "name": "ICPay",
       "tagline": "Custodial ICP wallet, username payments, icBucket storage, and icCron scheduling",
       "category": "payments",
+      "website": "https://icpay.app",
+      "onchainUrl": "https://63dke-waaaa-aaaan-q6mvq-cai.icp0.io",
       "logo": "https://icpay.app/images/logo/logo-72.webp",
       "canisterCount": 3,
       "canisterIds": [

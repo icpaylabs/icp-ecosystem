@@ -6,6 +6,8 @@
       "name": "Babble",
       "tagline": "Babble is a fun and intuitive open community video chat all hosted on the Internet Computer.",
       "category": "tooling",
+      "website": "https://coynw-4qaaa-aaaal-qbgwq-cai.ic0.app/",
+      "onchainUrl": "https://coynw-4qaaa-aaaal-qbgwq-cai.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1591270549514293255/p31uAASJ_400x400.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -21,6 +23,8 @@
       "name": "DocuTrack",
       "tagline": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
       "category": "tooling",
+      "website": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io/",
+      "onchainUrl": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753660650689.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -35,6 +39,8 @@
       "name": "Konectª DAO",
       "tagline": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a...",
       "category": "tooling",
+      "website": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io/",
+      "onchainUrl": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086103788087061.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -49,6 +55,8 @@
       "name": "lift_cash",
       "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
       "category": "tooling",
+      "website": "https://lift.cash/",
+      "onchainUrl": "https://3lwol-yyaaa-aaaar-bgmda-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1755769160321.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -64,6 +72,8 @@
       "name": "NFTgeek",
       "tagline": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
       "category": "tooling",
+      "website": "https://nftgeek.app/",
+      "onchainUrl": "https://t5t44-naaaa-aaaah-qcutq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/139.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -78,6 +88,8 @@
       "name": "TRAX",
       "tagline": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
       "category": "tooling",
+      "website": "https://trax.so/",
+      "onchainUrl": "https://ecu3s-hiaaa-aaaaq-aacaq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/413.png",
       "canisterCount": 3,
       "canisterIds": [
@@ -94,6 +106,8 @@
       "name": "WASP",
       "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
       "category": "tooling",
+      "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
+      "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
       "canisterCount": 1,
       "canisterIds": [

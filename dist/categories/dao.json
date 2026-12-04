@@ -6,6 +6,8 @@
       "name": "BOOM DAO",
       "tagline": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
       "category": "dao",
+      "website": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
+      "onchainUrl": "https://u52bf-3qaaa-aaaal-qb5wq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/8.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -20,6 +22,8 @@
       "name": "Gold DAO",
       "tagline": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the worl...",
       "category": "dao",
+      "website": "https://www.gold-dao.org/",
+      "onchainUrl": "https://tw2vt-hqaaa-aaaaq-aab6a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/438.jpeg",
       "canisterCount": 3,
       "canisterIds": [
@@ -36,6 +40,8 @@
       "name": "ICVC",
       "tagline": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new...",
       "category": "dao",
+      "website": "https://ic-vc.com/",
+      "onchainUrl": "https://rwbxa-nqaaa-aaaaf-bifjq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756027236282.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -51,6 +57,8 @@
       "name": "NeutronStarDAO",
       "tagline": "A DAO from Neutron Star 👽",
       "category": "dao",
+      "website": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
+      "onchainUrl": "https://4jwox-pyaaa-aaaar-amjbq-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1667104182149718017/5a_sIe5U_400x400.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -66,6 +74,8 @@
       "name": "Personal_DAO",
       "tagline": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app...",
       "category": "dao",
+      "website": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
+      "onchainUrl": "https://ixqp7-kqaaa-aaaaq-aaetq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/265.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -81,6 +91,8 @@
       "name": "RuBaRu",
       "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
       "category": "dao",
+      "website": "https://rubaru.app/",
+      "onchainUrl": "https://fkrpv-mqaaa-aaaar-ahyra-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
       "canisterCount": 1,
       "canisterIds": [

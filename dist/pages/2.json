@@ -7,6 +7,8 @@
       "name": "CitadelICP",
       "tagline": "CITADELICP is the first full-cycle advertising agency managed by the community.",
       "category": "infrastructure",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1509624492980645892/m7NNGI3o_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -21,6 +23,8 @@
       "name": "ckHEDGE",
       "tagline": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing cryp...",
       "category": "defi",
+      "website": "https://ckhedge.finance/",
+      "onchainUrl": "https://zmgig-haaaa-aaaar-ayd6a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/452.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -36,6 +40,8 @@
       "name": "Cosmo-Gem",
       "tagline": "100 gems created by watcher and AI. They are the origin of the story and harbor mysterious life forces. The Cosmo-Gem project has a story...",
       "category": "nft",
+      "website": "https://linktr.ee/cosmogem",
+      "onchainUrl": "https://exwqn-uaaaa-aaaaf-qaeaa-cai.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1605656919443525633/yEDUL6dE_400x400.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -53,6 +59,8 @@
       "name": "crpytoText",
       "tagline": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specia...",
       "category": "nft",
+      "website": "https://cryptotext.one/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1512073879971250176/itI6vSe0_400x400.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -67,6 +75,8 @@
       "name": "Cthulhu.icp",
       "tagline": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
       "category": "gaming",
+      "website": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app/",
+      "onchainUrl": "https://tznuc-liaaa-aaaag-aa2sq-cai.ic0.app",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/179.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -81,6 +91,8 @@
       "name": "Cygnus",
       "tagline": "Effortless management of ICP cycle and Canister for the Internet Computer.",
       "category": "infrastructure",
+      "website": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app/",
+      "onchainUrl": "https://topge-siaaa-aaaai-qns6a-cai.ic0.app",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717343193763118380.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -95,6 +107,8 @@
       "name": "Dappjak Labs",
       "tagline": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital...",
       "category": "infrastructure",
+      "website": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io/",
+      "onchainUrl": "https://5ys3x-aqaaa-aaaam-adevq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900595932.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -109,6 +123,8 @@
       "name": "DEAD Roulette",
       "tagline": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the cham...",
       "category": "defi",
+      "website": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io/",
+      "onchainUrl": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1773615784460.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -123,6 +139,8 @@
       "name": "DFOOTY",
       "tagline": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
       "category": "nft",
+      "website": "https://www.dfooty.com/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1526693646430621696/MjGfjbOu_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -137,6 +155,8 @@
       "name": "DocuTrack",
       "tagline": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
       "category": "tooling",
+      "website": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io/",
+      "onchainUrl": "https://wavpu-oiaaa-aaaam-aabuq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753660650689.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -151,6 +171,8 @@
       "name": "Dragginz",
       "tagline": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
       "category": "gaming",
+      "website": "https://dragginz.io/",
+      "onchainUrl": "https://24t4l-hyaaa-aaaar-ar2rq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/266.jpeg",
       "canisterCount": 5,
       "canisterIds": [
@@ -169,6 +191,8 @@
       "name": "DSCVR",
       "tagline": "Web3 social content platform with communities, feeds, and creator rewards",
       "category": "social",
+      "website": "https://dscvr.one",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.icp0.io",
       "logo": "https://dscvr.one/favicon.ico",
       "canisterCount": 1,
       "canisterIds": [

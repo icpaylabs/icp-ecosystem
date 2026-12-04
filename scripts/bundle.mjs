@@ -37,6 +37,8 @@ const toSummary = (p) => ({
   name: p.name,
   tagline: p.tagline,
   category: p.category,
+  website: p.website || null,
+  onchainUrl: p.onchainUrl,
   logo: p.logo,
   canisterCount: p.canisters?.length || 0,
   canisterIds: (p.canisters || []).map((c) => c.id),

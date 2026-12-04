@@ -7,6 +7,8 @@
       "name": "Seachan",
       "tagline": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech orien...",
       "category": "social",
+      "website": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app/",
+      "onchainUrl": "https://th2xf-nyaaa-aaaap-qaitq-cai.ic0.app",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/153.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -21,6 +23,8 @@
       "name": "Signals",
       "tagline": "A unique SocialFi space for making connections, discovering local events and creating decentralized communities. Signals is a DAO. The mo...",
       "category": "social",
+      "website": "https://signalsicp.com/",
+      "onchainUrl": "https://2fydv-iqaaa-aaaak-qap6q-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/124.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -35,6 +39,8 @@
       "name": "SNEED",
       "tagline": "A 'blank canvas' #SNS DAO on the Internet Computer Protocol #ICP. Non-inflationary, decentralized, and secure. By the community, for the...",
       "category": "defi",
+      "website": "https://icsneed.com/",
+      "onchainUrl": "https://aury7-ryaaa-aaaar-auzia-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1735373335326769152/u_ot_KML_400x400.png",
       "canisterCount": 3,
       "canisterIds": [
@@ -51,6 +57,8 @@
       "name": "Sonic",
       "tagline": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral par...",
       "category": "defi",
+      "website": "https://sonic.ooo/",
+      "onchainUrl": "https://qbizb-wiaaa-aaaaq-aabwq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519615960.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -66,6 +74,8 @@
       "name": "SSS",
       "tagline": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a syst...",
       "category": "defi",
+      "website": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io/",
+      "onchainUrl": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1771235573670.jpeg",
       "canisterCount": 3,
       "canisterIds": [
@@ -82,6 +92,8 @@
       "name": "stakeGeek",
       "tagline": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rew...",
       "category": "defi",
+      "website": "https://stakegeek.app/",
+      "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718274255499564518.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -96,6 +108,8 @@
       "name": "tacodao",
       "tagline": "The tastiest entrypoint into the ICP ecosystem.",
       "category": "defi",
+      "website": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io/",
+      "onchainUrl": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718664320877140238.jpeg",
       "canisterCount": 4,
       "canisterIds": [
@@ -113,6 +127,8 @@
       "name": "Taggr",
       "tagline": "Autonomous, DAO-governed microblogging network running 100% on-chain",
       "category": "social",
+      "website": "https://taggr.network",
+      "onchainUrl": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.icp0.io",
       "logo": "https://6qfxa-ryaaa-aaaai-qbhsq-cai.raw.icp0.io/favicon.ico",
       "canisterCount": 1,
       "canisterIds": [
@@ -131,6 +147,8 @@
       "name": "toniqlabs",
       "tagline": "We build professional tools and services on the decentralized web",
       "category": "infrastructure",
+      "website": "https://toniqlabs.com/",
+      "onchainUrl": "https://igpeu-waaaa-aaaad-qaava-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/308.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -145,6 +163,8 @@
       "name": "Toolkit ∞",
       "tagline": "The driving force that unites governance, projects, and collaboration. Fostering innovation, connectivity, and decentralized growth on th...",
       "category": "infrastructure",
+      "website": "https://ic-toolkit.app/",
+      "onchainUrl": "https://wprdh-xyaaa-aaaaf-bmziq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751894846257649795.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -160,6 +180,8 @@
       "name": "TRAX",
       "tagline": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
       "category": "tooling",
+      "website": "https://trax.so/",
+      "onchainUrl": "https://ecu3s-hiaaa-aaaaq-aacaq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/413.png",
       "canisterCount": 3,
       "canisterIds": [
@@ -176,6 +198,8 @@
       "name": "WASP",
       "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
       "category": "tooling",
+      "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
+      "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
       "canisterCount": 1,
       "canisterIds": [

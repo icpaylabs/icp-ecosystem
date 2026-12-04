@@ -7,6 +7,8 @@
       "name": "ICP Community Conference",
       "tagline": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
       "category": "infrastructure",
+      "website": "https://www.icp-cc.com/",
+      "onchainUrl": "https://l7ra6-uqaaa-aaaaq-aadea-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717038754746356398.png",
       "canisterCount": 3,
       "canisterIds": [
@@ -23,6 +25,8 @@
       "name": "ICP Tokens",
       "tagline": "The all-in-one tool for investors within the ICP ecosystem.",
       "category": "infrastructure",
+      "website": "https://icptokens.net/",
+      "onchainUrl": "https://5bgep-3aaaa-aaaar-a3toq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717508893719565798.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -37,6 +41,8 @@
       "name": "ICPex",
       "tagline": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
       "category": "defi",
+      "website": "https://next.icpex.org/",
+      "onchainUrl": "https://sy7ft-vqaaa-aaaar-bc2sq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519958779.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -54,6 +60,8 @@
       "name": "ICPlatypus",
       "tagline": "10,000 Platypus NFTs. Future = P2E + Stake + Lifecycles + Breeding + Tokens.",
       "category": "nft",
+      "website": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1516524571859378178/l_nyjwWl_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -68,6 +76,8 @@
       "name": "ICVC",
       "tagline": "ICVC (Internet Computer Venture) is a decentralized venture fund backing founders building on the sovereign cryptographic cloud — the new...",
       "category": "dao",
+      "website": "https://ic-vc.com/",
+      "onchainUrl": "https://rwbxa-nqaaa-aaaaf-bifjq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756027236282.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -83,6 +93,8 @@
       "name": "ICX",
       "tagline": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
       "category": "social",
+      "website": "https://icx.one/",
+      "onchainUrl": "https://u67kc-jyaaa-aaaaq-aabpq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717542106861048703.png",
       "canisterCount": 2,
       "canisterIds": [
@@ -98,6 +110,8 @@
       "name": "idGeek 2.0",
       "tagline": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds...",
       "category": "nft",
+      "website": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io/",
+      "onchainUrl": "https://xdtth-dyaaa-aaaah-qc73q-cai.raw.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772468075373.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -112,6 +126,8 @@
       "name": "internetcomputers",
       "tagline": "ICPCS is an upcoming collection of 7,777 virtual PCs on the Internet Computer. Holders of ICPCS will be granted governance over the proje...",
       "category": "nft",
+      "website": "https://icpcs.io/",
+      "onchainUrl": "https://h5aet-waaaa-aaaab-qaamq-cai.raw.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1493659248311558144/Ny820I0q_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -126,6 +142,8 @@
       "name": "iUSD",
       "tagline": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
       "category": "defi",
+      "website": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app/",
+      "onchainUrl": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1541367151986200576/d2E6HZh7_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -140,6 +158,8 @@
       "name": "Kinic",
       "tagline": "Search re-imagined for web3. Front-end canister explorer.",
       "category": "infrastructure",
+      "website": "https://kinic.io/",
+      "onchainUrl": "https://73mez-iiaaa-aaaaq-aaasq-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1534479688948584450/daoq_bz8_400x400.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -155,6 +175,8 @@
       "name": "Konectª DAO",
       "tagline": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a...",
       "category": "tooling",
+      "website": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io/",
+      "onchainUrl": "https://qmtwu-wqaaa-aaaan-qlrya-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086103788087061.jpeg",
       "canisterCount": 1,
       "canisterIds": [
@@ -169,6 +191,8 @@
       "name": "KongSwap",
       "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
       "category": "defi",
+      "website": "https://kongswap.io/",
+      "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
       "canisterCount": 4,
       "canisterIds": [

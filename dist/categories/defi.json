@@ -6,6 +6,8 @@
       "name": "ICPSwap",
       "tagline": "Full-stack decentralized exchange and DeFi hub on the Internet Computer",
       "category": "defi",
+      "website": "https://icpswap.com",
+      "onchainUrl": "https://nccrc-uqaaa-aaaak-akqxa-cai.icp0.io",
       "logo": "https://icptokens.net/storage/I6NySk88XEoZyu2tws1IzmK2XQKjP1gI018KOzVE.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -25,6 +27,8 @@
       "name": "$TENDY",
       "tagline": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users o...",
       "category": "defi",
+      "website": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
+      "onchainUrl": "https://6apnh-nqaaa-aaaar-any4a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/268.jpeg",
       "canisterCount": 3,
       "canisterIds": [
@@ -41,6 +45,8 @@
       "name": "ChainKeyX",
       "tagline": "A non custodian neobank for #bitcoin and ethereum ecosystem on #icp.",
       "category": "defi",
+      "website": "https://4o4fw-4yaaa-aaaar-a2ffq-cai.icp0.io",
+      "onchainUrl": "https://4o4fw-4yaaa-aaaar-a2ffq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/446.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -56,6 +62,8 @@
       "name": "ckHEDGE",
       "tagline": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing cryp...",
       "category": "defi",
+      "website": "https://ckhedge.finance/",
+      "onchainUrl": "https://zmgig-haaaa-aaaar-ayd6a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/452.jpeg",
       "canisterCount": 2,
       "canisterIds": [
@@ -71,6 +79,8 @@
       "name": "DEAD Roulette",
       "tagline": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the cham...",
       "category": "defi",
+      "website": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io/",
+      "onchainUrl": "https://fsd5n-pyaaa-aaaap-qtkna-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1773615784460.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -85,6 +95,8 @@
       "name": "Dvinity Lotterty",
       "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
       "category": "defi",
+      "website": "https://dvinity.eu/",
+      "onchainUrl": "https://4zmwe-paaaa-aaaam-qdwxa-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -99,6 +111,8 @@
       "name": "Fomowell",
       "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
       "category": "defi",
+      "website": "https://btc.fomowell.com/",
+      "onchainUrl": "https://2k4tv-cyaaa-aaaar-bd6ca-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -116,6 +130,8 @@
       "name": "ICPex",
       "tagline": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
       "category": "defi",
+      "website": "https://next.icpex.org/",
+      "onchainUrl": "https://sy7ft-vqaaa-aaaar-bc2sq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519958779.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -133,6 +149,8 @@
       "name": "iUSD",
       "tagline": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
       "category": "defi",
+      "website": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app/",
+      "onchainUrl": "https://mk2a2-miaaa-aaaak-aavra-cai.ic0.app",
       "logo": "https://pbs.twimg.com/profile_images/1541367151986200576/d2E6HZh7_400x400.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -147,6 +165,8 @@
       "name": "KongSwap",
       "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
       "category": "defi",
+      "website": "https://kongswap.io/",
+      "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
       "canisterCount": 4,
       "canisterIds": [
@@ -164,6 +184,8 @@
       "name": "Menese Protocol",
       "tagline": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura...",
       "category": "defi",
+      "website": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io/",
+      "onchainUrl": "https://cqby3-2qaaa-aaaad-aczdq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1769063310810.jpg",
       "canisterCount": 1,
       "canisterIds": [
@@ -178,6 +200,8 @@
       "name": "Neutrinite",
       "tagline": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-c...",
       "category": "defi",
+      "website": "https://neutrinite.io/",
+      "onchainUrl": "https://f54if-eqaaa-aaaaq-aacea-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757477396246.png",
       "canisterCount": 2,
       "canisterIds": [
@@ -193,6 +217,8 @@
       "name": "SNEED",
       "tagline": "A 'blank canvas' #SNS DAO on the Internet Computer Protocol #ICP. Non-inflationary, decentralized, and secure. By the community, for the...",
       "category": "defi",
+      "website": "https://icsneed.com/",
+      "onchainUrl": "https://aury7-ryaaa-aaaar-auzia-cai.icp0.io",
       "logo": "https://pbs.twimg.com/profile_images/1735373335326769152/u_ot_KML_400x400.png",
       "canisterCount": 3,
       "canisterIds": [
@@ -209,6 +235,8 @@
       "name": "Sonic",
       "tagline": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral par...",
       "category": "defi",
+      "website": "https://sonic.ooo/",
+      "onchainUrl": "https://qbizb-wiaaa-aaaaq-aabwq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519615960.jpg",
       "canisterCount": 2,
       "canisterIds": [
@@ -224,6 +252,8 @@
       "name": "SSS",
       "tagline": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a syst...",
       "category": "defi",
+      "website": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io/",
+      "onchainUrl": "https://vfn5g-waaaa-aaaai-q36nq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1771235573670.jpeg",
       "canisterCount": 3,
       "canisterIds": [
@@ -240,6 +270,8 @@
       "name": "stakeGeek",
       "tagline": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rew...",
       "category": "defi",
+      "website": "https://stakegeek.app/",
+      "onchainUrl": "https://nc5pq-taaaa-aaaar-a4d7a-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718274255499564518.png",
       "canisterCount": 1,
       "canisterIds": [
@@ -254,6 +286,8 @@
       "name": "tacodao",
       "tagline": "The tastiest entrypoint into the ICP ecosystem.",
       "category": "defi",
+      "website": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io/",
+      "onchainUrl": "https://52t5b-iqaaa-aaaal-ai4uq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718664320877140238.jpeg",
       "canisterCount": 4,
       "canisterIds": [
@@ -271,6 +305,8 @@
       "name": "WaterNeuron",
       "tagline": "The easiest way to liquid stake ICP.",
       "category": "defi",
+      "website": "https://waterneuron.fi/",
+      "onchainUrl": "https://3fudd-diaaa-aaaar-bgmca-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756026998994.jpg",
       "canisterCount": 3,
       "canisterIds": [
@@ -287,6 +323,8 @@
       "name": "Windoge98",
       "tagline": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
       "category": "defi",
+      "website": "https://windoge98.com/#/",
+      "onchainUrl": "https://ow6el-gyaaa-aaaar-av5na-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756410661514.jpg",
       "canisterCount": 4,
       "canisterIds": [
@@ -304,6 +342,8 @@
       "name": "zkPoker",
       "tagline": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
       "category": "defi",
+      "website": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
+      "onchainUrl": "https://k7gyw-4iaaa-aaaar-bhzhq-cai.icp0.io",
       "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752062558429106113.png",
       "canisterCount": 1,
       "canisterIds": [
