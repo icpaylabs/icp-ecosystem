@@ -1,0 +1,172 @@
+{
+  "page": 5,
+  "totalPages": 7,
+  "projects": [
+    {
+      "id": "lift-cash",
+      "name": "lift_cash",
+      "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1755769160321.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "3lwol-yyaaa-aaaar-bgmda-cai",
+        "jv7ya-gqaaa-aaaaf-ahdoq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "menese-protocol",
+      "name": "Menese Protocol",
+      "tagline": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1769063310810.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "cqby3-2qaaa-aaaad-aczdq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nauts-world",
+      "name": "Nauts World",
+      "tagline": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1591084589161877504/8E8mZ0pm_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "neutrinite",
+      "name": "Neutrinite",
+      "tagline": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-c...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757477396246.png",
+      "canisterCount": 2,
+      "canisterIds": [
+        "f54if-eqaaa-aaaaq-aacea-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "neutronstardao",
+      "name": "NeutronStarDAO",
+      "tagline": "A DAO from Neutron Star 👽",
+      "category": "dao",
+      "logo": "https://pbs.twimg.com/profile_images/1667104182149718017/5a_sIe5U_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "4jwox-pyaaa-aaaar-amjbq-cai",
+        "3iq22-xyaaa-aaaar-amjrq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nfid-wallet",
+      "name": "NFID Wallet",
+      "tagline": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753410830974.png",
+      "canisterCount": 4,
+      "canisterIds": [
+        "66hym-7iaaa-aaaaf-bm7aa-cai",
+        "prkg5-paaaa-aaaaf-aqbia-cai",
+        "mih44-vaaaa-aaaaq-aaekq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nftgeek",
+      "name": "NFTgeek",
+      "tagline": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/139.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "t5t44-naaaa-aaaah-qcutq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "onicai",
+      "name": "onicai",
+      "tagline": "onicai is the premier Decentralized AI solutions developer house with a track record of technical breakthroughs, AI product releases, and...",
+      "category": "ai",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772480472346.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "mepna-eqaaa-aaaar-bclua-cai",
+        "gxhuz-sqaaa-aaaar-ac6la-cai",
+        "bp6pm-yiaaa-aaaaq-aafba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "outpost",
+      "name": "Outpost",
+      "tagline": "Together we're building a novel metaverse hub connecting 100's of Web 3.0 projects & welcoming the next wave of early adopters to the fut...",
+      "category": "gaming",
+      "logo": "https://pbs.twimg.com/profile_images/1516820849403338755/ikRSuYl6_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "personal-dao",
+      "name": "Personal_DAO",
+      "tagline": "A web3 app that functions as a gated DAO, treasury, data storage solution & more. Built 100% on the #ICP blockchain. 100% custody of app...",
+      "category": "dao",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/265.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "ixqp7-kqaaa-aaaaq-aaetq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "querio",
+      "name": "querio",
+      "tagline": "Querio is a search engine of exceptional speed and accuracy that empowers its users to search over the Internet Computer.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/272.png",
+      "canisterCount": 2,
+      "canisterIds": [
+        "vi5vh-wyaaa-aaaan-qizxa-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rubaru",
+      "name": "RuBaRu",
+      "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+      "category": "dao",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "fkrpv-mqaaa-aaaar-ahyra-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

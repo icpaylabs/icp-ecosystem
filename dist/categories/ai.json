@@ -1,0 +1,35 @@
+{
+  "category": "ai",
+  "projects": [
+    {
+      "id": "aaaaa-aa",
+      "name": "aaaaa-aa ∞",
+      "tagline": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+      "category": "ai",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752136092929087673.png",
+      "canisterCount": 3,
+      "canisterIds": [
+        "lq5j2-hyaaa-aaaag-atvca-cai",
+        "l67es-4iaaa-aaaag-atvda-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "onicai",
+      "name": "onicai",
+      "tagline": "onicai is the premier Decentralized AI solutions developer house with a track record of technical breakthroughs, AI product releases, and...",
+      "category": "ai",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772480472346.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "mepna-eqaaa-aaaar-bclua-cai",
+        "gxhuz-sqaaa-aaaar-ac6la-cai",
+        "bp6pm-yiaaa-aaaaq-aafba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

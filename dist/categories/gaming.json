@@ -1,0 +1,48 @@
+{
+  "category": "gaming",
+  "projects": [
+    {
+      "id": "cthulhu-icp",
+      "name": "Cthulhu.icp",
+      "tagline": "Cthulhu 🐙 & the Void are being summoned to the ICP Blockchain! ☠️ Survive, 👨‍🌾 Farm, 🧲 Collect & ⚔️ Battle.",
+      "category": "gaming",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/179.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "tznuc-liaaa-aaaag-aa2sq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dragginz",
+      "name": "Dragginz",
+      "tagline": "Dragginz is a 3D MMORPG. Play the game your way! Hatch and raise Dragginz to accompany you on your adventures.",
+      "category": "gaming",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/266.jpeg",
+      "canisterCount": 5,
+      "canisterIds": [
+        "24t4l-hyaaa-aaaar-ar2rq-cai",
+        "vhrev-7iaaa-aaaaf-ad56q-cai",
+        "zxeu2-7aaaa-aaaaq-aaafa-cai",
+        "zfcdd-tqaaa-aaaaq-aaaga-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "outpost",
+      "name": "Outpost",
+      "tagline": "Together we're building a novel metaverse hub connecting 100's of Web 3.0 projects & welcoming the next wave of early adopters to the fut...",
+      "category": "gaming",
+      "logo": "https://pbs.twimg.com/profile_images/1516820849403338755/ikRSuYl6_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

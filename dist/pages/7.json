@@ -1,0 +1,80 @@
+{
+  "page": 7,
+  "totalPages": 7,
+  "projects": [
+    {
+      "id": "waterneuron",
+      "name": "WaterNeuron",
+      "tagline": "The easiest way to liquid stake ICP.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756026998994.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "3fudd-diaaa-aaaar-bgmca-cai",
+        "jcmow-hyaaa-aaaaq-aadlq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "windoge98",
+      "name": "Windoge98",
+      "tagline": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756410661514.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "ow6el-gyaaa-aaaar-av5na-cai",
+        "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+        "rh2pm-ryaaa-aaaan-qeniq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "y-ral",
+      "name": "Y-ral",
+      "tagline": "Anything can be Y-ral! Monetise Time on Social Media. IC's first decentralised TikTok.",
+      "category": "social",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/138.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "67bll-riaaa-aaaaq-aaauq-cai",
+        "6rdgd-kyaaa-aaaaq-aaavq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "yuku",
+      "name": "Yuku",
+      "tagline": "Yuku AI Web3 Platform: Your Gateway to NFTs, 3D Space and AI Avatar!",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717085803396014479.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "cj5nf-5yaaa-aaaaq-aacxq-cai",
+        "atbfz-diaaa-aaaaq-aacyq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "zkpoker",
+      "name": "zkPoker",
+      "tagline": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752062558429106113.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "k7gyw-4iaaa-aaaar-bhzhq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

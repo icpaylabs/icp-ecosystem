@@ -1,0 +1,209 @@
+{
+  "category": "nft",
+  "projects": [
+    {
+      "id": "amirof-arof",
+      "name": "AMIROF (AROF)",
+      "tagline": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in...",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/59.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "lrd4y-3yaaa-aaaag-qanrq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "boxy-dude",
+      "name": "BOXY DUDE",
+      "tagline": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/397.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "cgnqv-iaaaa-aaaap-qb5uq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "cosmo-gem",
+      "name": "Cosmo-Gem",
+      "tagline": "100 gems created by watcher and AI. They are the origin of the story and harbor mysterious life forces. The Cosmo-Gem project has a story...",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1605656919443525633/yEDUL6dE_400x400.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "exwqn-uaaaa-aaaaf-qaeaa-cai",
+        "6hsbt-vqaaa-aaaaf-aaafq-cai",
+        "ly3jt-paaaa-aaaaf-aqzka-cai",
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "crpytotext",
+      "name": "crpytoText",
+      "tagline": "cryptoText is an NFT collection consisting of 202 special pieces in ASCII text art content and HTML format, which we have prepared specia...",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1512073879971250176/itI6vSe0_400x400.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dfooty",
+      "name": "DFOOTY",
+      "tagline": "Football's coming home: NFT collection of 5,000 footballers living on the InternetComputer.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1526693646430621696/MjGfjbOu_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "galactic-guardians",
+      "name": "Galactic Guardians",
+      "tagline": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1507537703335829514/-E7I6t67_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gnight-punks",
+      "name": "GNight Punks",
+      "tagline": "Multi-Chain Web3 Community featuring Clean night mode 'pixel punks' with grey skin-tones and vibrant night light colors 🚀🌕🎶",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/21.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "oo3y5-mqaaa-aaaar-atutq-cai",
+        "lz4bg-hyaaa-aaaar-aeofq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-dream-whale",
+      "name": "IC Dream whale",
+      "tagline": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1547048331398238208/hPFj5MI5_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-genesis-saorsa-labs",
+      "name": "IC Genesis | Saorsa Labs",
+      "tagline": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the...",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1514499687050629120/G56VwOGT_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "x3ruu-5iaaa-aaaad-qby4a-cai",
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-ghost",
+      "name": "IC Ghost",
+      "tagline": "GHOST is the first meme coin on ICP.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1742949444352647169/3DhaGY18_400x400.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "fjbi2-fyaaa-aaaan-qanjq-cai",
+        "4c4fd-caaaa-aaaaq-aaa3a-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icplatypus",
+      "name": "ICPlatypus",
+      "tagline": "10,000 Platypus NFTs. Future = P2E + Stake + Lifecycles + Breeding + Tokens.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1516524571859378178/l_nyjwWl_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "idgeek-2-0",
+      "name": "idGeek 2.0",
+      "tagline": "Internet Identity sales now run through dedicated, immutable smart contracts deployed by sellers. No central marketplace. No pooled funds...",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1772468075373.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "xdtth-dyaaa-aaaah-qc73q-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "internetcomputers",
+      "name": "internetcomputers",
+      "tagline": "ICPCS is an upcoming collection of 7,777 virtual PCs on the Internet Computer. Holders of ICPCS will be granted governance over the proje...",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1493659248311558144/Ny820I0q_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nauts-world",
+      "name": "Nauts World",
+      "tagline": "Welcome to Astronautics HQ a gateway to the Nauts metaverse.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1591084589161877504/8E8mZ0pm_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "yuku",
+      "name": "Yuku",
+      "tagline": "Yuku AI Web3 Platform: Your Gateway to NFTs, 3D Space and AI Avatar!",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717085803396014479.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "cj5nf-5yaaa-aaaaq-aacxq-cai",
+        "atbfz-diaaa-aaaaq-aacyq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

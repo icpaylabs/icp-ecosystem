@@ -1,0 +1,100 @@
+{
+  "category": "tooling",
+  "projects": [
+    {
+      "id": "babble",
+      "name": "Babble",
+      "tagline": "Babble is a fun and intuitive open community video chat all hosted on the Internet Computer.",
+      "category": "tooling",
+      "logo": "https://pbs.twimg.com/profile_images/1591270549514293255/p31uAASJ_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "coynw-4qaaa-aaaal-qbgwq-cai",
+        "udkjh-5iaaa-aaaag-qa3nq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "docutrack",
+      "name": "DocuTrack",
+      "tagline": "DocuTrack is a proof-of-concept dapp built on the Internet Computer for sharing and managing documents.",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753660650689.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "wavpu-oiaaa-aaaam-aabuq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "konect-dao",
+      "name": "Konectª DAO",
+      "tagline": "Protocol on-boarding dApps to unify users calendars in one protocol, owned and controlled by DAO. Starting by our own products, we have a...",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086103788087061.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "qmtwu-wqaaa-aaaan-qlrya-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "lift-cash",
+      "name": "lift_cash",
+      "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1755769160321.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "3lwol-yyaaa-aaaar-bgmda-cai",
+        "jv7ya-gqaaa-aaaaf-ahdoq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nftgeek",
+      "name": "NFTgeek",
+      "tagline": "IC NFT Analytics and Portfolio. The house of the Geeks: https://geekfactory.app",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/139.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "t5t44-naaaa-aaaah-qcutq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "trax",
+      "name": "TRAX",
+      "tagline": "TRAX is a new way for artists to release music, capture fan data and earn more - supercharged by the latest technology in web3.",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/413.png",
+      "canisterCount": 3,
+      "canisterIds": [
+        "ecu3s-hiaaa-aaaaq-aacaq-cai",
+        "emww2-4yaaa-aaaaq-aacbq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "wasp",
+      "name": "WASP",
+      "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+      "category": "tooling",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "uiukd-xyaaa-aaaad-qhonq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

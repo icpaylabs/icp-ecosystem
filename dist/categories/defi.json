@@ -1,0 +1,297 @@
+{
+  "category": "defi",
+  "projects": [
+    {
+      "id": "icpswap",
+      "name": "ICPSwap",
+      "tagline": "Full-stack decentralized exchange and DeFi hub on the Internet Computer",
+      "category": "defi",
+      "logo": "https://icptokens.net/storage/I6NySk88XEoZyu2tws1IzmK2XQKjP1gI018KOzVE.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "nccrc-uqaaa-aaaak-akqxa-cai"
+      ],
+      "tags": [
+        "defi",
+        "dex",
+        "swap",
+        "icrc"
+      ],
+      "featured": true
+    },
+    {
+      "id": "tendy",
+      "name": "$TENDY",
+      "tagline": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users o...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/268.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "6apnh-nqaaa-aaaar-any4a-cai",
+        "4pdas-zaaaa-aaaan-qdmxa-cai",
+        "iozql-7iaaa-aaaah-advvq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "chainkeyx",
+      "name": "ChainKeyX",
+      "tagline": "A non custodian neobank for #bitcoin and ethereum ecosystem on #icp.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/446.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "4o4fw-4yaaa-aaaar-a2ffq-cai",
+        "vzhuv-eyaaa-aaaar-a2pha-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ckhedge",
+      "name": "ckHEDGE",
+      "tagline": "Revolutionizing crypto hedging with ICP's chain-key technology. Secure, efficient, and innovative financial instruments for managing cryp...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/452.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "zmgig-haaaa-aaaar-ayd6a-cai",
+        "yj43m-piaaa-aaaar-ayija-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dead-roulette",
+      "name": "DEAD Roulette",
+      "tagline": "DEAD Roulette is an on-chain survival gambling game built on the Internet Computer. Players start a session and repeatedly “pull the cham...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1773615784460.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "fsd5n-pyaaa-aaaap-qtkna-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dvinity-lotterty",
+      "name": "Dvinity Lotterty",
+      "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "4zmwe-paaaa-aaaam-qdwxa-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "fomowell",
+      "name": "Fomowell",
+      "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "2k4tv-cyaaa-aaaar-bd6ca-cai",
+        "qyzts-uiaaa-aaaar-aw4ca-cai",
+        "o4zzi-qaaaa-aaaaq-aaeeq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icpex",
+      "name": "ICPex",
+      "tagline": "The Next-Gen Decentralized Exchange with Lightning-Fast Settlement.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519958779.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "sy7ft-vqaaa-aaaar-bc2sq-cai",
+        "qyzts-uiaaa-aaaar-aw4ca-cai",
+        "lvfsa-2aaaa-aaaaq-aaeyq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "iusd",
+      "name": "iUSD",
+      "tagline": "Decentralized stablecoin secured by trustless Bitcoin in ICP",
+      "category": "defi",
+      "logo": "https://pbs.twimg.com/profile_images/1541367151986200576/d2E6HZh7_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "mk2a2-miaaa-aaaak-aavra-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "kongswap",
+      "name": "KongSwap",
+      "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "maceh-niaaa-aaaaf-bm37q-cai",
+        "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+        "o7oak-iyaaa-aaaaq-aadzq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "menese-protocol",
+      "name": "Menese Protocol",
+      "tagline": "Multichain execution layer. Sovereign wallets, cross-chain tokens, liquidity, routing & automation across 50+ chains. Backed by Mercatura...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1769063310810.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "cqby3-2qaaa-aaaad-aczdq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "neutrinite",
+      "name": "Neutrinite",
+      "tagline": "Neutrinite is a DeFi infrastructure project on the Internet Computer (ICP) that focuses on simplifying tokenized app development and on-c...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757477396246.png",
+      "canisterCount": 2,
+      "canisterIds": [
+        "f54if-eqaaa-aaaaq-aacea-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sneed",
+      "name": "SNEED",
+      "tagline": "A 'blank canvas' #SNS DAO on the Internet Computer Protocol #ICP. Non-inflationary, decentralized, and secure. By the community, for the...",
+      "category": "defi",
+      "logo": "https://pbs.twimg.com/profile_images/1735373335326769152/u_ot_KML_400x400.png",
+      "canisterCount": 3,
+      "canisterIds": [
+        "aury7-ryaaa-aaaar-auzia-cai",
+        "hvgxa-wqaaa-aaaaq-aacia-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic",
+      "tagline": "Fully on-chain & open-source! Swap tokens like a pro, stack those fees as a liquidity provider, join the AMM vibe, and be an integral par...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753519615960.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "qbizb-wiaaa-aaaaq-aabwq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sss",
+      "name": "SSS",
+      "tagline": "SSS is a fully on-chain trading system on ICP. Not another AMM tweak: we’re productizing deterministic execution + auditability as a syst...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1771235573670.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "vfn5g-waaaa-aaaai-q36nq-cai",
+        "6ufqp-yaaaa-aaaac-bbcqq-cai",
+        "32y5t-7yaaa-aaaac-bbcma-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stakegeek",
+      "name": "stakeGeek",
+      "tagline": "stakeGeek is 100% on-chain application that provides liquid staking solution for ICP tokens. This allows users to earn native staking rew...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718274255499564518.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "nc5pq-taaaa-aaaar-a4d7a-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "tacodao",
+      "name": "tacodao",
+      "tagline": "The tastiest entrypoint into the ICP ecosystem.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1718664320877140238.jpeg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "52t5b-iqaaa-aaaal-ai4uq-cai",
+        "lizfz-ryaaa-aaaar-bagsa-cai",
+        "kknbx-zyaaa-aaaaq-aae4a-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "waterneuron",
+      "name": "WaterNeuron",
+      "tagline": "The easiest way to liquid stake ICP.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756026998994.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "3fudd-diaaa-aaaar-bgmca-cai",
+        "jcmow-hyaaa-aaaaq-aadlq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "windoge98",
+      "name": "Windoge98",
+      "tagline": "The retro fusion operating system empowering users on the Internet Computer. Fully on chain, fully awesome. $EXE $ICP",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1756410661514.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "ow6el-gyaaa-aaaar-av5na-cai",
+        "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+        "rh2pm-ryaaa-aaaan-qeniq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "zkpoker",
+      "name": "zkPoker",
+      "tagline": "Play poker online in a new, safer way. Our platform runs on blockchain technology, meaning no middlemen, just you and other players.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752062558429106113.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "k7gyw-4iaaa-aaaar-bhzhq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

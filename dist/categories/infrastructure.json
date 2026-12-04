@@ -1,0 +1,212 @@
+{
+  "category": "infrastructure",
+  "projects": [
+    {
+      "id": "221bravo-app",
+      "name": "221Bravo.App",
+      "tagline": "A blockchain explorer for ICP and ICRC tokens.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717342110289678284.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "vrtdr-dyaaa-aaaar-a2exq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "citadelicp",
+      "name": "CitadelICP",
+      "tagline": "CITADELICP is the first full-cycle advertising agency managed by the community.",
+      "category": "infrastructure",
+      "logo": "https://pbs.twimg.com/profile_images/1509624492980645892/m7NNGI3o_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "cygnus",
+      "name": "Cygnus",
+      "tagline": "Effortless management of ICP cycle and Canister for the Internet Computer.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717343193763118380.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "topge-siaaa-aaaai-qns6a-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dappjak-labs",
+      "name": "Dappjak Labs",
+      "tagline": "dApp Crafting on The Unstoppable Internet. Dappjak Labs is an AI-powered development studio building the infrastructure for true digital...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900595932.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "5ys3x-aqaaa-aaaam-adevq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "elna-ai",
+      "name": "ELNA AI",
+      "tagline": "ELNA is a community-driven decentralised AI agent creation platform that bridges the gap between the development, creation and monetisati...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751830857454430752.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "gemj7-oyaaa-aaaaq-aacnq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "geekfactory",
+      "name": "GeekFactory",
+      "tagline": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751895272371763701.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "nc5pq-taaaa-aaaar-a4d7a-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icexplorer",
+      "name": "ICExplorer",
+      "tagline": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockch...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752057032039634091.jpeg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "m7w7t-haaaa-aaaac-ahdpa-cai",
+        "sdqdc-qaaaa-aaaac-ahnma-cai",
+        "ifwyg-gaaaa-aaaaq-aaeqq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icos",
+      "name": "icOS",
+      "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "viuwh-5iaaa-aaaag-abuta-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icp-community-conference",
+      "name": "ICP Community Conference",
+      "tagline": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717038754746356398.png",
+      "canisterCount": 3,
+      "canisterIds": [
+        "l7ra6-uqaaa-aaaaq-aadea-cai",
+        "lrtnw-paaaa-aaaaq-aadfa-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icp-tokens",
+      "name": "ICP Tokens",
+      "tagline": "The all-in-one tool for investors within the ICP ecosystem.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717508893719565798.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "5bgep-3aaaa-aaaar-a3toq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "kinic",
+      "name": "Kinic",
+      "tagline": "Search re-imagined for web3. Front-end canister explorer.",
+      "category": "infrastructure",
+      "logo": "https://pbs.twimg.com/profile_images/1534479688948584450/daoq_bz8_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "73mez-iiaaa-aaaaq-aaasq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nfid-wallet",
+      "name": "NFID Wallet",
+      "tagline": "Secure your assets with the most audited wallet on ICP and start exploring ICP applications in seconds. Trusted by hundreds of thousands...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1753410830974.png",
+      "canisterCount": 4,
+      "canisterIds": [
+        "66hym-7iaaa-aaaaf-bm7aa-cai",
+        "prkg5-paaaa-aaaaf-aqbia-cai",
+        "mih44-vaaaa-aaaaq-aaekq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "querio",
+      "name": "querio",
+      "tagline": "Querio is a search engine of exceptional speed and accuracy that empowers its users to search over the Internet Computer.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/272.png",
+      "canisterCount": 2,
+      "canisterIds": [
+        "vi5vh-wyaaa-aaaan-qizxa-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "toniqlabs",
+      "name": "toniqlabs",
+      "tagline": "We build professional tools and services on the decentralized web",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/308.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "igpeu-waaaa-aaaad-qaava-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "toolkit",
+      "name": "Toolkit ∞",
+      "tagline": "The driving force that unites governance, projects, and collaboration. Fostering innovation, connectivity, and decentralized growth on th...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751894846257649795.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "wprdh-xyaaa-aaaaf-bmziq-cai",
+        "tjknq-jqaaa-aaaaf-abekq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

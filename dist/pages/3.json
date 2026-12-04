@@ -1,0 +1,175 @@
+{
+  "page": 3,
+  "totalPages": 7,
+  "projects": [
+    {
+      "id": "dvinity-lotterty",
+      "name": "Dvinity Lotterty",
+      "tagline": "Fully on-chain. Fully transparent. Built for token communities.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768899773559.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "4zmwe-paaaa-aaaam-qdwxa-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "elna-ai",
+      "name": "ELNA AI",
+      "tagline": "ELNA is a community-driven decentralised AI agent creation platform that bridges the gap between the development, creation and monetisati...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751830857454430752.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "gemj7-oyaaa-aaaaq-aacnq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "fomowell",
+      "name": "Fomowell",
+      "tagline": "FomoWell is a decentralized platform for issuing and trading Bitcoin-backed assets, built on the Internet Computer. It offers a secure an...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1754038252541.jpg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "2k4tv-cyaaa-aaaar-bd6ca-cai",
+        "qyzts-uiaaa-aaaar-aw4ca-cai",
+        "o4zzi-qaaaa-aaaaq-aaeeq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "galactic-guardians",
+      "name": "Galactic Guardians",
+      "tagline": "2400 Galactic Guardians protecting the universe and Internet Computer.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1507537703335829514/-E7I6t67_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "geekfactory",
+      "name": "GeekFactory",
+      "tagline": "The house of the Geeks: userGeek, nftGeek, confiGeek, canisterGeek, idGeek, vpGeek.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1751895272371763701.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "nc5pq-taaaa-aaaar-a4d7a-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gnight-punks",
+      "name": "GNight Punks",
+      "tagline": "Multi-Chain Web3 Community featuring Clean night mode 'pixel punks' with grey skin-tones and vibrant night light colors 🚀🌕🎶",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/21.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "oo3y5-mqaaa-aaaar-atutq-cai",
+        "lz4bg-hyaaa-aaaar-aeofq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gold-dao",
+      "name": "Gold DAO",
+      "tagline": "The Gold DAO project represents a groundbreaking fusion of traditional gold and modern blockchain technology, allowing anyone in the worl...",
+      "category": "dao",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/438.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "tw2vt-hqaaa-aaaaq-aab6a-cai",
+        "tyyy3-4aaaa-aaaaq-aab7a-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-dream-whale",
+      "name": "IC Dream whale",
+      "tagline": "6666 Pure hand-painted, dreaming, freedom-loving, peace-loving whale, living on the Internet computer",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1547048331398238208/hPFj5MI5_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-genesis-saorsa-labs",
+      "name": "IC Genesis | Saorsa Labs",
+      "tagline": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the...",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1514499687050629120/G56VwOGT_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "x3ruu-5iaaa-aaaad-qby4a-cai",
+        "h5aet-waaaa-aaaab-qaamq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ic-ghost",
+      "name": "IC Ghost",
+      "tagline": "GHOST is the first meme coin on ICP.",
+      "category": "nft",
+      "logo": "https://pbs.twimg.com/profile_images/1742949444352647169/3DhaGY18_400x400.jpg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "fjbi2-fyaaa-aaaan-qanjq-cai",
+        "4c4fd-caaaa-aaaaq-aaa3a-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icexplorer",
+      "name": "ICExplorer",
+      "tagline": "IC Explorer is an ICP explorer hosted on the Internet Computer that aspires to become the leading on-chain AI data factory in the blockch...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752057032039634091.jpeg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "m7w7t-haaaa-aaaac-ahdpa-cai",
+        "sdqdc-qaaaa-aaaac-ahnma-cai",
+        "ifwyg-gaaaa-aaaaq-aaeqq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "icos",
+      "name": "icOS",
+      "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "viuwh-5iaaa-aaaag-abuta-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

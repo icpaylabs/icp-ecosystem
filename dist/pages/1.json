@@ -1,0 +1,186 @@
+{
+  "page": 1,
+  "totalPages": 7,
+  "projects": [
+    {
+      "id": "icpay",
+      "name": "ICPay",
+      "tagline": "Custodial ICP wallet, username payments, icBucket storage, and icCron scheduling",
+      "category": "payments",
+      "logo": "https://icpay.app/images/logo/logo-72.webp",
+      "canisterCount": 3,
+      "canisterIds": [
+        "6vbhm-nqaaa-aaaan-q6muq-cai",
+        "fly6t-piaaa-aaaan-q6oga-cai",
+        "w2fxo-5qaaa-aaaan-q6zxq-cai"
+      ],
+      "tags": [
+        "payments",
+        "wallet",
+        "icrc",
+        "storage",
+        "cron"
+      ],
+      "featured": true
+    },
+    {
+      "id": "icpswap",
+      "name": "ICPSwap",
+      "tagline": "Full-stack decentralized exchange and DeFi hub on the Internet Computer",
+      "category": "defi",
+      "logo": "https://icptokens.net/storage/I6NySk88XEoZyu2tws1IzmK2XQKjP1gI018KOzVE.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "nccrc-uqaaa-aaaak-akqxa-cai"
+      ],
+      "tags": [
+        "defi",
+        "dex",
+        "swap",
+        "icrc"
+      ],
+      "featured": true
+    },
+    {
+      "id": "openchat",
+      "name": "OpenChat",
+      "tagline": "Decentralized end-to-end on-chain messaging and community platform on ICP",
+      "category": "social",
+      "logo": "https://icptokens.net/storage/8cBZ6xVhdF4BhlhHJMhQAedonKHV9KmRcCAs8vLG.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "6hsbt-vqaaa-aaaaf-aaafq-cai"
+      ],
+      "tags": [
+        "social",
+        "messaging",
+        "sns",
+        "dao"
+      ],
+      "featured": true
+    },
+    {
+      "id": "tendy",
+      "name": "$TENDY",
+      "tagline": "TENDY hopes to bridge the gap of “meme tokens” and “utility” tokens by providing liquidity and unique arbitrage opportunities for users o...",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/268.jpeg",
+      "canisterCount": 3,
+      "canisterIds": [
+        "6apnh-nqaaa-aaaar-any4a-cai",
+        "4pdas-zaaaa-aaaan-qdmxa-cai",
+        "iozql-7iaaa-aaaah-advvq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "221bravo-app",
+      "name": "221Bravo.App",
+      "tagline": "A blockchain explorer for ICP and ICRC tokens.",
+      "category": "infrastructure",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717342110289678284.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "vrtdr-dyaaa-aaaar-a2exq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "8-years-gang",
+      "name": "8 Years Gang",
+      "tagline": "Community NFT for 8-year Neuron owners. We are the guardians of the world's largest DAO, the Network Nervous System (NNS) of Internet Com...",
+      "category": "social",
+      "logo": "https://pbs.twimg.com/profile_images/1632037042384252928/h_K7xpCp_400x400.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "4xvtj-3aaaa-aaaaf-asq4a-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "aaaaa-aa",
+      "name": "aaaaa-aa ∞",
+      "tagline": "The first #AI agent on $ICP. News, highlights, insights, education and #ICP awareness.",
+      "category": "ai",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752136092929087673.png",
+      "canisterCount": 3,
+      "canisterIds": [
+        "lq5j2-hyaaa-aaaag-atvca-cai",
+        "l67es-4iaaa-aaaag-atvda-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "amirof-arof",
+      "name": "AMIROF (AROF)",
+      "tagline": "A collection of mysterious NFTs with a special artistic design. With a limited number of 200 NFT, this group has started its activity in...",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/59.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "lrd4y-3yaaa-aaaag-qanrq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "babble",
+      "name": "Babble",
+      "tagline": "Babble is a fun and intuitive open community video chat all hosted on the Internet Computer.",
+      "category": "tooling",
+      "logo": "https://pbs.twimg.com/profile_images/1591270549514293255/p31uAASJ_400x400.jpg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "coynw-4qaaa-aaaal-qbgwq-cai",
+        "udkjh-5iaaa-aaaag-qa3nq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "boom-dao",
+      "name": "BOOM DAO",
+      "tagline": "We are the leading gaming DAO of the Internet Computer blockchain. Our mission is to build the gaming vertical for $ICP ecosystem.",
+      "category": "dao",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/8.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "u52bf-3qaaa-aaaal-qb5wq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "boxy-dude",
+      "name": "BOXY DUDE",
+      "tagline": "We're a community of 10K Dudes and 10K Girls ready to take over the BoxyWorld.",
+      "category": "nft",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/397.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "cgnqv-iaaaa-aaaap-qb5uq-cai"
+      ],
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "chainkeyx",
+      "name": "ChainKeyX",
+      "tagline": "A non custodian neobank for #bitcoin and ethereum ecosystem on #icp.",
+      "category": "defi",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/446.jpeg",
+      "canisterCount": 2,
+      "canisterIds": [
+        "4o4fw-4yaaa-aaaar-a2ffq-cai",
+        "vzhuv-eyaaa-aaaar-a2pha-cai"
+      ],
+      "tags": [],
+      "featured": false
+    }
+  ]
+}

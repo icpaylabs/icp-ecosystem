@@ -1,0 +1,26 @@
+{
+  "category": "payments",
+  "projects": [
+    {
+      "id": "icpay",
+      "name": "ICPay",
+      "tagline": "Custodial ICP wallet, username payments, icBucket storage, and icCron scheduling",
+      "category": "payments",
+      "logo": "https://icpay.app/images/logo/logo-72.webp",
+      "canisterCount": 3,
+      "canisterIds": [
+        "6vbhm-nqaaa-aaaan-q6muq-cai",
+        "fly6t-piaaa-aaaan-q6oga-cai",
+        "w2fxo-5qaaa-aaaan-q6zxq-cai"
+      ],
+      "tags": [
+        "payments",
+        "wallet",
+        "icrc",
+        "storage",
+        "cron"
+      ],
+      "featured": true
+    }
+  ]
+}
