@@ -3,6 +3,22 @@
   "totalPages": 7,
   "projects": [
     {
+      "id": "wasp",
+      "name": "WASP",
+      "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
+      "category": "tooling",
+      "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
+      "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "uiukd-xyaaa-aaaad-qhonq-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": false
+    },
+    {
       "id": "waterneuron",
       "name": "WaterNeuron",
       "tagline": "The easiest way to liquid stake ICP.",

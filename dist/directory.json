@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T11:31:04.363Z",
+  "generatedAt": "2026-12-06T12:48:19.296Z",
   "stats": {
-    "totalProjects": 77,
+    "totalProjects": 78,
     "featuredProjects": 3,
-    "totalCanisters": 147,
+    "totalCanisters": 148,
     "categoryCounts": {
       "payments": 1,
       "defi": 20,
       "infrastructure": 15,
-      "social": 8,
+      "social": 9,
       "nft": 15,
       "ai": 2,
       "tooling": 7,
@@ -899,6 +899,40 @@
       "featured": false,
       "verified": false,
       "createdAt": "2026-12-04T00:00:00Z"
+    },
+    {
+      "id": "icforums",
+      "name": "IC Forums",
+      "tagline": "Find your favorite communities on the Internet Computer.",
+      "description": "Create and manage your own community forum on the Internet Computer. Join and create communities of all types, from gaming to sports, productivity, science, wellness and more.",
+      "category": "social",
+      "website": "https://icforums.xyz/",
+      "onchainUrl": "https://meazi-4iaaa-aaaab-acvrq-cai.icp0.io/",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1767591118435.png",
+      "showcaseImages": [
+        "https://pbs.twimg.com/card_img/2127192801989271552/KxdsANek?format=png&name=small",
+        "https://us1.discourse-cdn.com/flex023/uploads/dfn/optimized/3X/7/c/7cfd45df2caa8fd5827208c565586f28452d6f9e_2_672x500.jpeg",
+        "https://kr3uw-kyaaa-aaaab-qg4oa-cai.raw.icp0.io/blobs/77703121528791991348002812615972505815",
+        "https://pbs.twimg.com/media/HRv03OXXcAABlnx?format=jpg&name=900x900",
+        "https://kr3uw-kyaaa-aaaab-qg4oa-cai.raw.icp0.io/blobs/77703121525806926550864913750337212756",
+        "https://us1.discourse-cdn.com/flex023/uploads/dfn/optimized/3X/a/7/a75ac9f67e5bf51a345f5ca59864015f5b9c206e_2_690x442.jpeg",
+        "https://us1.discourse-cdn.com/flex023/uploads/dfn/optimized/3X/1/0/10515dd0b929e849252894d234c60a95663311e4_2_690x472.png",
+        "https://pbs.twimg.com/media/HRqrRAWWoAAuLVU?format=jpg&name=900x900"
+      ],
+      "socials": {
+        "x": "https://x.com/icpforums"
+      },
+      "canisters": [
+        {
+          "id": "meazi-4iaaa-aaaab-acvrq-cai",
+          "name": "Frontend Canister",
+          "role": "frontend"
+        }
+      ],
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "createdAt": "2026-12-04T22:25:37.637Z"
     },
     {
       "id": "ic-genesis-saorsa-labs",

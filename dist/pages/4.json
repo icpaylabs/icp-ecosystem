@@ -3,6 +3,22 @@
   "totalPages": 7,
   "projects": [
     {
+      "id": "icos",
+      "name": "icOS",
+      "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
+      "category": "infrastructure",
+      "website": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io/",
+      "onchainUrl": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "viuwh-5iaaa-aaaag-abuta-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": false
+    },
+    {
       "id": "icp-community-conference",
       "name": "ICP Community Conference",
       "tagline": "The 1st conference that celebrates, inspires & connects the #ICP ecosystem! Expect demos, airdrops, talks, and more.",
@@ -181,25 +197,6 @@
       "canisterCount": 1,
       "canisterIds": [
         "qmtwu-wqaaa-aaaan-qlrya-cai"
-      ],
-      "tags": [],
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "kongswap",
-      "name": "KongSwap",
-      "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
-      "category": "defi",
-      "website": "https://kongswap.io/",
-      "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
-      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
-      "canisterCount": 4,
-      "canisterIds": [
-        "maceh-niaaa-aaaaf-bm37q-cai",
-        "y3rqn-fyaaa-aaaaf-a7z6a-cai",
-        "o7oak-iyaaa-aaaaq-aadzq-cai",
-        "ryjl3-tyaaa-aaaaa-aaaba-cai"
       ],
       "tags": [],
       "featured": false,

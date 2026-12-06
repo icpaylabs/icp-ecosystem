@@ -138,6 +138,22 @@
       "verified": false
     },
     {
+      "id": "icforums",
+      "name": "IC Forums",
+      "tagline": "Find your favorite communities on the Internet Computer.",
+      "category": "social",
+      "website": "https://icforums.xyz/",
+      "onchainUrl": "https://meazi-4iaaa-aaaab-acvrq-cai.icp0.io/",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1767591118435.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "meazi-4iaaa-aaaab-acvrq-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": true
+    },
+    {
       "id": "ic-genesis-saorsa-labs",
       "name": "IC Genesis | Saorsa Labs",
       "tagline": "The IC Genesis Project is the first collection released by Saorsa Labs and is a collection of 25 handmade digital prints celebrating the...",
@@ -186,22 +202,6 @@
         "sdqdc-qaaaa-aaaac-ahnma-cai",
         "ifwyg-gaaaa-aaaaq-aaeqq-cai",
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
-      ],
-      "tags": [],
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "icos",
-      "name": "icOS",
-      "tagline": "Decentralized Cloud Operating System built on the Internet Computer Protocol. icOS is a decentralized browser-based operating system buil...",
-      "category": "infrastructure",
-      "website": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io/",
-      "onchainUrl": "https://viuwh-5iaaa-aaaag-abuta-cai.icp0.io",
-      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1768900375868.png",
-      "canisterCount": 1,
-      "canisterIds": [
-        "viuwh-5iaaa-aaaag-abuta-cai"
       ],
       "tags": [],
       "featured": false,

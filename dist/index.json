@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T11:31:04.363Z",
+  "generatedAt": "2026-12-06T12:48:19.296Z",
   "pageSize": 12,
   "totalPages": 7,
   "stats": {
-    "totalProjects": 77,
+    "totalProjects": 78,
     "featuredProjects": 3,
-    "totalCanisters": 147,
+    "totalCanisters": 148,
     "categoryCounts": {
       "payments": 1,
       "defi": 20,
       "infrastructure": 15,
-      "social": 8,
+      "social": 9,
       "nft": 15,
       "ai": 2,
       "tooling": 7,

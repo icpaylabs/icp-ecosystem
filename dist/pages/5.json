@@ -3,6 +3,25 @@
   "totalPages": 7,
   "projects": [
     {
+      "id": "kongswap",
+      "name": "KongSwap",
+      "tagline": "Cross-chain swaps, prediction markets & AI yield. No bridges, no wrappers, no limits.",
+      "category": "defi",
+      "website": "https://kongswap.io/",
+      "onchainUrl": "https://maceh-niaaa-aaaaf-bm37q-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1752042275462426532.jpeg",
+      "canisterCount": 4,
+      "canisterIds": [
+        "maceh-niaaa-aaaaf-bm37q-cai",
+        "y3rqn-fyaaa-aaaaf-a7z6a-cai",
+        "o7oak-iyaaa-aaaaq-aadzq-cai",
+        "ryjl3-tyaaa-aaaaa-aaaba-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": false
+    },
+    {
       "id": "lift-cash",
       "name": "lift_cash",
       "tagline": "Lift Cash is a decentralised platform empowering communities to govern monetary policies, earn rewards, and build a fair, inclusive economy.",
@@ -183,22 +202,6 @@
       "canisterIds": [
         "vi5vh-wyaaa-aaaan-qizxa-cai",
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
-      ],
-      "tags": [],
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "rubaru",
-      "name": "RuBaRu",
-      "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
-      "category": "dao",
-      "website": "https://rubaru.app/",
-      "onchainUrl": "https://fkrpv-mqaaa-aaaar-ahyra-cai.icp0.io",
-      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
-      "canisterCount": 1,
-      "canisterIds": [
-        "fkrpv-mqaaa-aaaar-ahyra-cai"
       ],
       "tags": [],
       "featured": false,

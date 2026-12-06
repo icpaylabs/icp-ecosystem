@@ -3,6 +3,22 @@
   "totalPages": 7,
   "projects": [
     {
+      "id": "rubaru",
+      "name": "RuBaRu",
+      "tagline": "Building On-Chain Regenerative Creator-Consumer Economy. Wealth occur when everyone earn!",
+      "category": "dao",
+      "website": "https://rubaru.app/",
+      "onchainUrl": "https://fkrpv-mqaaa-aaaar-ahyra-cai.icp0.io",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1717086324101255769.jpeg",
+      "canisterCount": 1,
+      "canisterIds": [
+        "fkrpv-mqaaa-aaaar-ahyra-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": false
+    },
+    {
       "id": "seachan",
       "name": "Seachan",
       "tagline": "Seachan is a decentralized social platform built on Dfinity's Internet Computer. The goal of the project is to create a free-speech orien...",
@@ -188,22 +204,6 @@
         "ecu3s-hiaaa-aaaaq-aacaq-cai",
         "emww2-4yaaa-aaaaq-aacbq-cai",
         "ryjl3-tyaaa-aaaaa-aaaba-cai"
-      ],
-      "tags": [],
-      "featured": false,
-      "verified": false
-    },
-    {
-      "id": "wasp",
-      "name": "WASP",
-      "tagline": "🌐 WASP brings PHP, WordPress & Laravel into the blockchain era.",
-      "category": "tooling",
-      "website": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io/",
-      "onchainUrl": "https://uiukd-xyaaa-aaaad-qhonq-cai.icp0.io",
-      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1757404087430.jpg",
-      "canisterCount": 1,
-      "canisterIds": [
-        "uiukd-xyaaa-aaaad-qhonq-cai"
       ],
       "tags": [],
       "featured": false,

@@ -59,6 +59,22 @@
       "verified": true
     },
     {
+      "id": "icforums",
+      "name": "IC Forums",
+      "tagline": "Find your favorite communities on the Internet Computer.",
+      "category": "social",
+      "website": "https://icforums.xyz/",
+      "onchainUrl": "https://meazi-4iaaa-aaaab-acvrq-cai.icp0.io/",
+      "logo": "https://uodzj-4aaaa-aaaag-auexa-cai.icp0.io/logos/1767591118435.png",
+      "canisterCount": 1,
+      "canisterIds": [
+        "meazi-4iaaa-aaaab-acvrq-cai"
+      ],
+      "tags": [],
+      "featured": false,
+      "verified": true
+    },
+    {
       "id": "icx",
       "name": "ICX",
       "tagline": "Researching and Developing Experimental Social Networks on top of the Internet Computer.",
